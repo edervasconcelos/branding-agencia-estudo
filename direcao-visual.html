@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Etapa 4 · Direção Visual e Estudos de Logo (RX30, RX45 e Tactta)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;1,400&family=Outfit:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F6F5F1;
+    --surface: #FFFFFF;
+    --ink: #121210;
+    --muted: #62605A;
+    --line: #E4E1D9;
+    --dark: #101012;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Manrope', 'Segoe UI', Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  header.hero {
+    background: var(--dark);
+    color: #F6F5F1;
+    padding: 56px 0 48px;
+    border-bottom: 1px solid #242428;
+  }
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #A5A29B;
+    margin: 0 0 14px;
+  }
+  header.hero h1 {
+    font-size: clamp(30px, 4.4vw, 52px);
+    line-height: 1.06;
+    letter-spacing: -0.025em;
+    margin: 0 0 16px;
+    max-width: 18ch;
+  }
+  header.hero p.lead {
+    color: #C7C4BC;
+    font-size: 17px;
+    max-width: 66ch;
+    margin: 0 0 28px;
+  }
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .pill {
+    border: 1px solid #2D2D33;
+    background: #18181B;
+    color: #E5E3DC;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  nav.tabs {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(246, 245, 241, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.tabs .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .tab-btns {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font: 600 13px/1 'Manrope', sans-serif;
+    cursor: pointer;
+    transition: background .16s ease, color .16s ease, border-color .16s ease;
+  }
+  .tab-btn.active, .tab-btn:hover {
+    background: var(--ink);
+    color: #FFFFFF;
+    border-color: var(--ink);
+  }
+  .mode-note {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  section {
+    padding: 52px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .sec-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+  .sec-head h2 {
+    font-size: clamp(24px, 3vw, 34px);
+    letter-spacing: -0.02em;
+    margin: 4px 0 0;
+  }
+  .sec-head p {
+    color: var(--muted);
+    margin: 0;
+    max-width: 54ch;
+    font-size: 15px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .brand-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .stage-pair {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .stage {
+    padding: 36px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    min-height: 156px;
+  }
+  .stage svg {
+    width: min(100%, 275px);
+    height: auto;
+  }
+  .stage-label {
+    position: absolute;
+    left: 14px;
+    top: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    opacity: 0.65;
+  }
+  .stage-light {
+    border-bottom: 1px solid var(--line);
+  }
+  .card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    flex: 1;
+  }
+  .kicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  .brand-title {
+    font-size: 26px;
+    font-weight: 800;
+    margin: 2px 0 4px;
+    letter-spacing: -0.02em;
+  }
+  .tagline {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0;
+  }
+  .swatches {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .swatch {
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    background: none;
+    text-align: left;
+  }
+  .swatch-box {
+    height: 44px;
+    border-radius: 8px;
+    border: 1px solid rgba(18, 18, 16, 0.12);
+    margin-bottom: 6px;
+  }
+  .swatch span {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .swatch small {
+    display: block;
+    font-size: 10px;
+    color: var(--muted);
+  }
+  .meta-box {
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+    font-size: 13.5px;
+    color: #2B2A26;
+  }
+  .meta-box strong {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .avatar-row {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: #FAF9F6;
+  }
+  .avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .avatar svg {
+    width: 38px;
+    height: 38px;
+  }
+  .avatar-info b {
+    display: block;
+    font-size: 14px;
+  }
+  .avatar-info span {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  /* Mockups de aplicação */
+  .mockup-slide {
+    border-radius: 14px;
+    padding: 24px;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .mockup-slide .m-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .mockup-slide .m-top svg {
+    height: 24px;
+    width: auto;
+  }
+  .mockup-slide .m-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    opacity: 0.72;
+  }
+  .mockup-slide h3 {
+    font-size: 21px;
+    line-height: 1.2;
+    margin: 22px 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .mockup-slide p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.78;
+  }
+  .mockup-slide .m-foot {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    opacity: 0.72;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 680px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 15px 18px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    background: #FAF9F6;
+  }
+  tr:last-child td { border-bottom: none; }
+  footer {
+    padding: 36px 0 56px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: var(--ink);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity .18s ease, transform .18s ease;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .hidden { display: none !important; }
+  @media (max-width: 980px) {
+    .grid-3 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div style="background:#18181B;border-bottom:1px solid #2A2A30;padding:10px 24px;font-family:Manrope,Segoe UI,Arial,sans-serif;font-size:12.5px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;"><a href="./index.html" style="color:#F6F5F1;text-decoration:none;font-weight:700;">← Voltar à Central da Marca</a><div style="display:flex;gap:14px;flex-wrap:wrap;"><a href="./direcao-visual.html" style="color:#C7C4BC;text-decoration:none;font-weight:600;">Galeria Visual</a><a href="./dossie-logos.html" style="color:#C7C4BC;text-decoration:none;font-weight:600;">Dossiê Logos e Aplicações</a><a href="https://miro.com/app/board/uXjVEDs8uEs=/" target="_blank" rel="noopener" style="color:#D49B2A;text-decoration:none;font-weight:700;">Board Miro ↗</a></div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Etapa 4 de 5 · Estudo Visual Comparativo · 11/12/2026</p>
+    <h1>Direção Visual e Conceitos de Logo</h1>
+    <p class="lead">Três territórios visuais completos, desenvolvidos em pé de igualdade para RX30, RX45 e Tactta. Sem clichês de agência criativa, sem azul de fundo e prontos para validação antes do deck final do board de sócios.</p>
+    <div class="pills">
+      <span class="pill">Marca 100% independente</span>
+      <span class="pill">Escola executiva de negócios</span>
+      <span class="pill">IA-native e velocidade</span>
+      <span class="pill">Logos vetoriais SVG em claro e escuro</span>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="wrap">
+    <div class="tab-btns" role="tablist">
+      <button class="tab-btn active" data-filter="all">Comparar os 3</button>
+      <button class="tab-btn" data-filter="rx30">Apenas RX30</button>
+      <button class="tab-btn" data-filter="rx45">Apenas RX45</button>
+      <button class="tab-btn" data-filter="tactta">Apenas Tactta</button>
+    </div>
+    <span class="mode-note">Clique em qualquer cor para copiar o HEX</span>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow" style="color:var(--muted);margin-bottom:4px;">01 · Identidade e Logos</p>
+        <h2>Conceito de marca, paleta e tipografia</h2>
+      </div>
+      <p>Cada finalista recebeu símbolo geométrico autoral, paleta de 5 cores (escuro, claro, suporte, texto e acento) e dupla de 2 Google Fonts.</p>
+    </div>
+
+    <div class="grid-3">
+      <!-- RX30 -->
+      <article class="brand-card" data-brand="rx30">
+        <div class="stage-pair">
+          <div class="stage" style="background:#0E0E10;color:#F6F5F2;">
+            <span class="stage-label">Fundo escuro</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none">
+  <g transform="translate(4,4)">
+    <path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+    <path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+    <path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+    <path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/>
+    <path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/>
+    <path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/>
+    <circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/>
+  </g>
+  <text x="102" y="54" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#F6F5F2">RX<tspan fill="#E54826">30</tspan></text>
+  <text x="104" y="74" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9A9AA3">COMPANY</text>
+</svg>
+          </div>
+          <div class="stage stage-light" style="background:#F6F5F2;color:#0E0E10;">
+            <span class="stage-label">Fundo claro</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none">
+  <g transform="translate(4,4)">
+    <path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="butt"/>
+    <path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="butt"/>
+    <path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="butt"/>
+    <path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/>
+    <path d="M27 27 L53 53" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="square"/>
+    <path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/>
+    <circle cx="40" cy="40" r="4.5" fill="#0E0E10"/>
+  </g>
+  <text x="102" y="54" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#0E0E10">RX<tspan fill="#E54826">30</tspan></text>
+  <text x="104" y="74" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#6E6E77">COMPANY</text>
+</svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <div>
+            <span class="kicker" style="color:#E54826;">Telemetria e Ritmo</span>
+            <h3 class="brand-title" style="font-family:'Space Grotesk',sans-serif;">RX30</h3>
+            <p class="tagline">Raio-X real. Receita em ciclos de 30 dias.</p>
+          </div>
+
+          <div class="meta-box">
+            <strong>Conceito da logo</strong>
+            Anel geométrico dividido em 4 arcos (os 4 sprints semanais do ciclo de 30 dias) atravessado por um X de precisão diagnóstica (Raio-X). Energia alta, técnico e cobrável.
+          </div>
+
+          <div class="meta-box">
+            <strong>Paleta (5 cores)</strong>
+            <div class="swatches">
+              <button class="swatch" data-hex="#0E0E10"><div class="swatch-box" style="background:#0E0E10"></div><span>Carbono</span><small>#0E0E10</small></button>
+              <button class="swatch" data-hex="#26262B"><div class="swatch-box" style="background:#26262B"></div><span>Grafite</span><small>#26262B</small></button>
+              <button class="swatch" data-hex="#E54826"><div class="swatch-box" style="background:#E54826"></div><span>Sinal</span><small>#E54826</small></button>
+              <button class="swatch" data-hex="#6E6E77"><div class="swatch-box" style="background:#6E6E77"></div><span>Aço</span><small>#6E6E77</small></button>
+              <button class="swatch" data-hex="#F6F5F2"><div class="swatch-box" style="background:#F6F5F2"></div><span>Papel</span><small>#F6F5F2</small></button>
+            </div>
+          </div>
+
+          <div class="meta-box">
+            <strong>Tipografia (2 Google Fonts)</strong>
+            <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;">Space Grotesk · Títulos e números</div>
+            <div style="font-family:'IBM Plex Sans',sans-serif;font-size:13.5px;color:var(--muted);">IBM Plex Sans · Relatórios, Raio-X e corpo</div>
+          </div>
+
+          <div class="avatar-row">
+            <div class="avatar" style="background:#0E0E10;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+  <path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+  <path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+  <path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/>
+  <path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/>
+  <path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/>
+  <circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/>
+</svg></div>
+            <div class="avatar-info">
+              <b>@rx30company</b>
+              <span>Ícone 1:1 para Instagram, favicon e LinkedIn</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- RX45 -->
+      <article class="brand-card" data-brand="rx45">
+        <div class="stage-pair">
+          <div class="stage" style="background:#101112;color:#F7F6F2;">
+            <span class="stage-label">Fundo escuro</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none">
+  <g transform="translate(4,4)">
+    <path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/>
+    <path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/>
+    <path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  </g>
+  <text x="102" y="54" font-family="'Outfit', 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#F7F6F2">RX<tspan fill="#D49B2A">45</tspan><tspan font-size="24" dy="-16" fill="#D49B2A">°</tspan></text>
+  <text x="104" y="74" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9B9E9F">GROWTH &amp; AI</text>
+</svg>
+          </div>
+          <div class="stage stage-light" style="background:#F7F6F2;color:#101112;">
+            <span class="stage-label">Fundo claro</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none">
+  <g transform="translate(4,4)">
+    <path d="M12 68 V12 H68" stroke="#101112" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M68 38 V68 H38" stroke="#101112" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/>
+    <path d="M22 58 L62 18" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/>
+    <path d="M38 18 H62 V42" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  </g>
+  <text x="102" y="54" font-family="'Outfit', 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#101112">RX<tspan fill="#B8811B">45</tspan><tspan font-size="24" dy="-16" fill="#B8811B">°</tspan></text>
+  <text x="104" y="74" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#6A6D72">GROWTH &amp; AI</text>
+</svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <div>
+            <span class="kicker" style="color:#B8811B;">Precisão e Trajetória 45°</span>
+            <h3 class="brand-title" style="font-family:'Outfit',sans-serif;">RX45</h3>
+            <p class="tagline">Precisão no diagnóstico. Receita em 45 graus.</p>
+          </div>
+
+          <div class="meta-box">
+            <strong>Conceito da logo</strong>
+            Moldura de diagnóstico cortada por uma diagonal ascendente exata de 45 graus. O símbolo já explica a tese de crescimento constante e sustentável sem precisar de texto.
+          </div>
+
+          <div class="meta-box">
+            <strong>Paleta (5 cores)</strong>
+            <div class="swatches">
+              <button class="swatch" data-hex="#101112"><div class="swatch-box" style="background:#101112"></div><span>Obsidiana</span><small>#101112</small></button>
+              <button class="swatch" data-hex="#2A2C2F"><div class="swatch-box" style="background:#2A2C2F"></div><span>Chumbo</span><small>#2A2C2F</small></button>
+              <button class="swatch" data-hex="#D49B2A"><div class="swatch-box" style="background:#D49B2A"></div><span>Ouro</span><small>#D49B2A</small></button>
+              <button class="swatch" data-hex="#6A6D72"><div class="swatch-box" style="background:#6A6D72"></div><span>Ardósia</span><small>#6A6D72</small></button>
+              <button class="swatch" data-hex="#F7F6F2"><div class="swatch-box" style="background:#F7F6F2"></div><span>Marfim</span><small>#F7F6F2</small></button>
+            </div>
+          </div>
+
+          <div class="meta-box">
+            <strong>Tipografia (2 Google Fonts)</strong>
+            <div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:19px;">Outfit · Títulos geométricos e 45°</div>
+            <div style="font-family:'Inter',sans-serif;font-size:13.5px;color:var(--muted);">Inter · Interfaces, tabelas e propostas</div>
+          </div>
+
+          <div class="avatar-row">
+            <div class="avatar" style="background:#101112;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/>
+  <path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/>
+  <path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg></div>
+            <div class="avatar-info">
+              <b>@rx45company</b>
+              <span>Ícone 1:1 com seta de 45° instantaneamente legível</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- TACTTA -->
+      <article class="brand-card" data-brand="tactta">
+        <div class="stage-pair">
+          <div class="stage" style="background:#121210;color:#F5F3EE;">
+            <span class="stage-label">Fundo escuro</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none">
+  <g transform="translate(4,4)">
+    <rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/>
+    <rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/>
+    <rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/>
+    <rect x="34" y="34" width="12" height="8" fill="#2AA87B"/>
+    <rect x="10" y="60" width="10" height="8" fill="#2AA87B"/>
+  </g>
+  <text x="102" y="53" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#F5F3EE">TAC<tspan fill="#2AA87B">TT</tspan>A</text>
+  <text x="104" y="74" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#9E9B92">REVENUE &amp; AI OPS</text>
+</svg>
+          </div>
+          <div class="stage stage-light" style="background:#F5F3EE;color:#121210;">
+            <span class="stage-label">Fundo claro</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none">
+  <g transform="translate(4,4)">
+    <rect x="10" y="14" width="60" height="9" fill="#121210"/>
+    <rect x="24" y="23" width="10" height="45" fill="#121210"/>
+    <rect x="46" y="23" width="10" height="45" fill="#121210"/>
+    <rect x="34" y="34" width="12" height="8" fill="#145943"/>
+    <rect x="10" y="60" width="10" height="8" fill="#145943"/>
+  </g>
+  <text x="102" y="53" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#121210">TAC<tspan fill="#145943">TT</tspan>A</text>
+  <text x="104" y="74" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#6C6960">REVENUE &amp; AI OPS</text>
+</svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <div>
+            <span class="kicker" style="color:#145943;">Firma Executiva de Receita</span>
+            <h3 class="brand-title" style="font-family:'Manrope',sans-serif;">Tactta</h3>
+            <p class="tagline">Velocidade de IA. Rigor de diretoria.</p>
+          </div>
+
+          <div class="meta-box">
+            <strong>Conceito da logo</strong>
+            Monograma arquitetônico com duplo T unido por barra superior de governança e ponte central em esmeralda (IA + critério humano). Sóbrio, institucional e atemporal.
+          </div>
+
+          <div class="meta-box">
+            <strong>Paleta (5 cores)</strong>
+            <div class="swatches">
+              <button class="swatch" data-hex="#121210"><div class="swatch-box" style="background:#121210"></div><span>Ônix</span><small>#121210</small></button>
+              <button class="swatch" data-hex="#2B2A26"><div class="swatch-box" style="background:#2B2A26"></div><span>Carvão</span><small>#2B2A26</small></button>
+              <button class="swatch" data-hex="#145943"><div class="swatch-box" style="background:#145943"></div><span>Esmeralda</span><small>#145943</small></button>
+              <button class="swatch" data-hex="#6C6960"><div class="swatch-box" style="background:#6C6960"></div><span>Pedra</span><small>#6C6960</small></button>
+              <button class="swatch" data-hex="#F5F3EE"><div class="swatch-box" style="background:#F5F3EE"></div><span>Areia</span><small>#F5F3EE</small></button>
+            </div>
+          </div>
+
+          <div class="meta-box">
+            <strong>Tipografia (2 Google Fonts)</strong>
+            <div style="font-family:'Manrope',sans-serif;font-weight:800;font-size:19px;">Manrope · Títulos, dados e operação</div>
+            <div style="font-family:'Newsreader',serif;font-style:italic;font-size:16px;color:var(--muted);">Newsreader · Destaque editorial executivo</div>
+          </div>
+
+          <div class="avatar-row">
+            <div class="avatar" style="background:#121210;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/>
+  <rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/>
+  <rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/>
+  <rect x="34" y="34" width="12" height="8" fill="#2AA87B"/>
+  <rect x="10" y="60" width="10" height="8" fill="#2AA87B"/>
+</svg></div>
+            <div class="avatar-info">
+              <b>@tacttacompany</b>
+              <span>Monograma TT com presença forte em tamanho mínimo</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow" style="color:var(--muted);margin-bottom:4px;">02 · Prova em Uso Real</p>
+        <h2>Como cada marca veste uma capa executiva de proposta</h2>
+      </div>
+      <p>Mesmo conteúdo real (Raio-X + MQL, SQL e faturamento) vestido pelas 3 identidades para avaliar peso na mesa do cliente.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="mockup-slide" data-brand="rx30" style="background:#0E0E10;color:#F6F5F2;border:1px solid #26262B;">
+        <div class="m-top">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+  <path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+  <path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/>
+  <path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/>
+  <path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/>
+  <path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/>
+  <circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/>
+</svg>
+          <span class="m-tag" style="color:#E54826;">RAIO-X DO MÊS · CICLO 01</span>
+        </div>
+        <div>
+          <h3 style="font-family:'Space Grotesk',sans-serif;">Diagnóstico de Aquisição e Plano de 30 Dias</h3>
+          <p>4 sprints semanais, produção acelerada por IA e metas auditáveis de MQL, SQL e faturamento.</p>
+        </div>
+        <div class="m-foot">
+          <span>RX30 COMPANY</span>
+          <span>rx30.com.br</span>
+        </div>
+      </div>
+
+      <div class="mockup-slide" data-brand="rx45" style="background:#101112;color:#F7F6F2;border:1px solid #2A2C2F;">
+        <div class="m-top">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/>
+  <path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/>
+  <path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
+          <span class="m-tag" style="color:#D49B2A;">PLANO DE TRAJETÓRIA · 45°</span>
+        </div>
+        <div>
+          <h3 style="font-family:'Outfit',sans-serif;">Engenharia de Crescimento e Escala Sustentável</h3>
+          <p>Raio-X cirúrgico do funil, IA na execução e curva contínua de receita sem picos artificiais.</p>
+        </div>
+        <div class="m-foot">
+          <span>RX45 GROWTH &amp; AI</span>
+          <span>rx45.com.br</span>
+        </div>
+      </div>
+
+      <div class="mockup-slide" data-brand="tactta" style="background:#121210;color:#F5F3EE;border:1px solid #2B2A26;">
+        <div class="m-top">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/>
+  <rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/>
+  <rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/>
+  <rect x="34" y="34" width="12" height="8" fill="#2AA87B"/>
+  <rect x="10" y="60" width="10" height="8" fill="#2AA87B"/>
+</svg>
+          <span class="m-tag" style="color:#2AA87B;">PROPOSTA EXECUTIVA · REVOPS</span>
+        </div>
+        <div>
+          <h3 style="font-family:'Manrope',sans-serif;">Operação Tática de Marketing e <em style="font-family:'Newsreader',serif;font-weight:400;color:#2AA87B;">Receita Previsível</em></h3>
+          <p>Velocidade de IA na produção com governança humana sênior em cada decisão de funil e caixa.</p>
+        </div>
+        <div class="m-foot">
+          <span>TACTTA COMPANY</span>
+          <span>tactta.com.br</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="border-bottom:none;">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow" style="color:var(--muted);margin-bottom:4px;">03 · Critério de Decisão</p>
+        <h2>Comparativo visual direto para o board</h2>
+      </div>
+      <p>Resumo prático do que muda na percepção de mercado entre as três identidades.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Critério visual</th>
+            <th>RX30</th>
+            <th>RX45</th>
+            <th>Tactta</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Sensação imediata</strong></td>
+            <td>Velocidade, telemetria, pulso mensal</td>
+            <td>Engenharia, precisão, crescimento estável</td>
+            <td>Firma de diretoria, solidez, governança</td>
+          </tr>
+          <tr>
+            <td><strong>Cor de assinatura</strong></td>
+            <td>Vermelho-Sinal (#E54826) sobre Carbono</td>
+            <td>Ouro-Âmbar (#D49B2A) sobre Obsidiana</td>
+            <td>Verde-Esmeralda (#145943) sobre Ônix e Areia</td>
+          </tr>
+          <tr>
+            <td><strong>Força do símbolo isolado</strong></td>
+            <td>Alta (ciclo de 4 sprints + X)</td>
+            <td>Muito alta (seta geométrica de 45°)</td>
+            <td>Muito alta (monograma arquitetônico TT)</td>
+          </tr>
+          <tr>
+            <td><strong>Aplicação em vestuário e brindes</strong></td>
+            <td>Excelente (estética esportiva/executiva)</td>
+            <td>Excelente (limpo, geométrico e minimalista)</td>
+            <td>Excelente (estética private / consultoria)</td>
+          </tr>
+          <tr>
+            <td><strong>Longevidade (5+ anos)</strong></td>
+            <td>Boa (sempre remete ao ciclo de 30 dias)</td>
+            <td>Muito alta (geometria de crescimento)</td>
+            <td>Máxima (atemporal para grupo ou holding)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  Etapa 4 · Direção Visual e Estudos de Logo · Próximo passo após validação: Etapa 5 (Deck Executivo Final para aprovação do Board de Sócios).
+</footer>
+
+<div class="toast" id="toast">HEX copiado</div>
+
+<script>
+  const btns = document.querySelectorAll('.tab-btn');
+  const items = document.querySelectorAll('[data-brand]');
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      items.forEach(el => {
+        el.classList.toggle('hidden', f !== 'all' && el.dataset.brand !== f);
+      });
+    });
+  });
+
+  const toast = document.getElementById('toast');
+  let timer;
+  document.querySelectorAll('.swatch').forEach(sw => {
+    sw.addEventListener('click', () => {
+      const hex = sw.dataset.hex;
+      if (navigator.clipboard) navigator.clipboard.writeText(hex).catch(() => {});
+      toast.textContent = hex + ' copiado';
+      toast.classList.add('show');
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove('show'), 1500);
+    });
+  });
+</script>
+</body>
+</html>

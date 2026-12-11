@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dossiê de Logos, Significado, Diagramação e Aplicações · RX30, RX45 e Tactta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;1,400&family=Outfit:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F5F4EF;
+    --surface: #FFFFFF;
+    --ink: #121210;
+    --muted: #62605A;
+    --line: #E3E0D7;
+    --dark: #101012;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Manrope', 'Segoe UI', Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1220px; margin: 0 auto; padding: 0 24px; }
+  header.top {
+    background: var(--dark);
+    color: #F6F5F1;
+    padding: 52px 0 44px;
+    border-bottom: 1px solid #242428;
+  }
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+    color: #A5A29B;
+  }
+  header.top h1 {
+    font-size: clamp(28px, 4.2vw, 48px);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    margin: 0 0 14px;
+    max-width: 24ch;
+  }
+  header.top p.lead {
+    color: #C7C4BC;
+    font-size: 16.5px;
+    max-width: 70ch;
+    margin: 0;
+  }
+  nav.bar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(245, 244, 239, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.bar .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tab {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 9px 16px;
+    border-radius: 999px;
+    font: 700 13px/1 'Manrope', sans-serif;
+    cursor: pointer;
+    transition: all .15s ease;
+  }
+  .tab.active, .tab:hover {
+    background: var(--ink);
+    color: #FFFFFF;
+    border-color: var(--ink);
+  }
+  .bar-note { font-size: 12px; color: var(--muted); font-weight: 600; }
+
+  /* CAPÍTULO DE MARCA */
+  .brand-chapter { border-bottom: 2px solid var(--line); }
+  .chapter-banner { padding: 44px 0; }
+  .ch-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+  .ch-head h2 {
+    font-size: clamp(34px, 4.5vw, 54px);
+    margin: 0 0 6px;
+    letter-spacing: -0.025em;
+    line-height: 1;
+  }
+  .ch-tag { margin: 0; font-size: 16px; opacity: 0.78; }
+  .ch-logo { width: min(100%, 300px); }
+  .ch-logo svg { width: 100%; height: auto; display: block; }
+
+  .ch-content { padding-top: 44px; padding-bottom: 60px; display: flex; flex-direction: column; gap: 52px; }
+  .sub-head { display: flex; gap: 18px; align-items: flex-start; margin-bottom: 22px; }
+  .sub-num { font-size: 28px; font-weight: 800; line-height: 1; letter-spacing: -0.03em; min-width: 36px; }
+  .sub-head h3 { margin: 0 0 4px; font-size: 22px; letter-spacing: -0.015em; }
+  .sub-head p { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+  /* FAMÍLIA DE VERSÕES */
+  .logo-matrix {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .lm-tile {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 36px 24px 28px;
+    min-height: 176px;
+    display: grid;
+    place-items: center;
+    position: relative;
+  }
+  .lm-lbl {
+    position: absolute;
+    left: 14px;
+    top: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .lm-h { width: min(100%, 240px); }
+  .lm-v { width: min(100%, 138px); }
+  .lm-h svg, .lm-v svg { width: 100%; height: auto; display: block; }
+
+  /* DIAGRAMAÇÃO E ANATOMIA */
+  .blueprint-wrap { margin-bottom: 22px; }
+  .anat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .anat-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px;
+  }
+  .anat-item h4 { margin: 0 0 8px; font-size: 14px; font-weight: 800; }
+  .anat-item p { margin: 0; font-size: 13px; color: #3D3B36; line-height: 1.5; }
+
+  .rules-split {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+  .spec-list {
+    margin: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .spec-row { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+  .spec-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .spec-row dt { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin-bottom: 4px; }
+  .spec-row dd { margin: 0; font-size: 13.5px; color: #262522; }
+
+  .min-and-dont { display: flex; flex-direction: column; gap: 16px; }
+  .min-box, .dont-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .min-box h4, .dont-box h4 {
+    margin: 0 0 12px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+  }
+  .min-row { display: flex; gap: 28px; align-items: flex-end; flex-wrap: wrap; }
+  .min-row span { display: block; font-size: 11px; color: var(--muted); margin-top: 8px; font-weight: 600; }
+  .dont-box ul { margin: 0; padding-left: 18px; font-size: 13px; color: #3D3B36; display: flex; flex-direction: column; gap: 6px; }
+
+  /* 6 APLICAÇÕES REAIS */
+  .apps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .app-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .app-cap {
+    padding: 12px 16px;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    background: #FAF9F5;
+    border-bottom: 1px solid var(--line);
+  }
+  .app-stage {
+    padding: 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* App 1: Slide */
+  .m-slide { border-radius: 10px; padding: 18px; min-height: 210px; display: flex; flex-direction: column; justify-content: space-between; }
+  .m-slide-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 9.5px; font-weight: 700; letter-spacing: 0.14em; }
+  .m-slide h4 { margin: 16px 0 6px; font-size: 18px; line-height: 1.2; }
+  .m-slide p { margin: 0; font-size: 12px; opacity: 0.78; }
+  .m-slide-ft { margin-top: 16px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; justify-content: space-between; font-size: 10px; opacity: 0.68; }
+
+  /* App 2: Instagram */
+  .m-ig { border: 1px solid var(--line); border-radius: 12px; padding: 14px; background: #FFFFFF; }
+  .ig-top { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; }
+  .ig-av { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; }
+  .ig-av svg { width: 32px; height: 32px; }
+  .ig-meta b { display: block; font-size: 13.5px; }
+  .ig-meta span { display: block; font-size: 11.5px; }
+  .ig-meta small { display: block; font-size: 10.5px; color: var(--muted); }
+  .ig-bio { margin: 0 0 6px; font-size: 11.5px; color: #2C2B27; line-height: 1.4; }
+  .ig-link { font-size: 11.5px; font-weight: 700; margin-bottom: 12px; }
+  .ig-hls { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
+  .ig-hl-ring { width: 38px; height: 38px; border-radius: 50%; border: 2px solid; margin: 0 auto 4px; display: grid; place-items: center; font-size: 10px; font-weight: 800; }
+  .ig-hl span { font-size: 10px; color: var(--muted); display: block; }
+
+  /* App 3: Cartão */
+  .m-cards { display: flex; flex-direction: column; gap: 10px; }
+  .bcard { border-radius: 10px; padding: 16px 18px; min-height: 98px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; }
+  .bcard-bar { position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; }
+  .bcard-back b { display: block; font-size: 14px; }
+  .bcard-back > div:first-child span { display: block; font-size: 11px; opacity: 0.7; }
+  .bcard-info { display: flex; justify-content: space-between; font-size: 10.5px; margin-top: 14px; flex-wrap: wrap; gap: 4px; }
+
+  /* App 4: Ads */
+  .m-ad { border-radius: 10px; padding: 18px; min-height: 210px; display: flex; flex-direction: column; justify-content: space-between; }
+  .m-ad-top { display: flex; justify-content: space-between; align-items: center; }
+  .m-ad-pill { font-size: 9px; font-weight: 800; letter-spacing: 0.12em; padding: 4px 9px; border-radius: 999px; }
+  .m-ad h4 { margin: 12px 0 6px; font-size: 16.5px; line-height: 1.24; }
+  .m-ad p { margin: 0 0 12px; font-size: 12px; opacity: 0.8; }
+  .m-ad-cta { border: 1.5px solid; border-radius: 8px; padding: 8px 12px; font-size: 11.5px; font-weight: 700; text-align: center; }
+
+  /* App 5: Dashboard Raio-X */
+  .m-dash { border-radius: 10px; overflow: hidden; }
+  .md-bar { padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; font-size: 9.5px; font-weight: 700; letter-spacing: 0.14em; }
+  .md-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 12px; }
+  .md-k { background: #FFFFFF; border: 1px solid #E2DFD6; border-radius: 8px; padding: 10px 8px; text-align: center; }
+  .md-k small { display: block; font-size: 8.5px; font-weight: 700; letter-spacing: 0.1em; color: var(--muted); }
+  .md-k b { display: block; font-size: 17px; margin: 3px 0 2px; }
+  .md-k span { display: block; font-size: 9.5px; color: var(--muted); }
+  .md-sprints { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; padding: 0 12px 12px; }
+  .md-sprints span { padding: 6px 8px; border-radius: 6px; font-size: 10px; font-weight: 700; text-align: center; }
+
+  /* App 6: Físico */
+  .m-phys { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-height: 210px; }
+  .phys-tee, .phys-book { border-radius: 10px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; align-items: center; position: relative; }
+  .tee-neck { width: 46px; height: 14px; border-bottom: 2px solid rgba(255,255,255,0.2); border-radius: 0 0 24px 24px; }
+  .tee-chest { width: 42px; align-self: flex-end; margin-right: 12px; margin-top: 10px; }
+  .book-mark { width: 88px; margin-top: 12px; }
+  .phys-lbl { font-size: 9.5px; opacity: 0.7; text-align: center; margin-top: auto; }
+
+  footer { padding: 36px 0 56px; color: var(--muted); font-size: 13px; }
+  .hidden { display: none !important; }
+
+  @media (max-width: 980px) {
+    .logo-matrix, .apps-grid { grid-template-columns: 1fr; }
+    .anat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .rules-split { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .anat-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div style="background:#18181B;border-bottom:1px solid #2A2A30;padding:10px 24px;font-family:Manrope,Segoe UI,Arial,sans-serif;font-size:12.5px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;"><a href="./index.html" style="color:#F6F5F1;text-decoration:none;font-weight:700;">← Voltar à Central da Marca</a><div style="display:flex;gap:14px;flex-wrap:wrap;"><a href="./direcao-visual.html" style="color:#C7C4BC;text-decoration:none;font-weight:600;">Galeria Visual</a><a href="./dossie-logos.html" style="color:#C7C4BC;text-decoration:none;font-weight:600;">Dossiê Logos e Aplicações</a><a href="https://miro.com/app/board/uXjVEDs8uEs=/" target="_blank" rel="noopener" style="color:#D49B2A;text-decoration:none;font-weight:700;">Board Miro ↗</a></div></div>
+
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Dossiê Completo de Identidade · Pré-Board de Sócios · 11/12/2026</p>
+    <h1>Logo, Significado, Diagramação e Aplicações</h1>
+    <p class="lead">Estudo aprofundado das três finalistas (RX30, RX45 e Tactta) no mesmo padrão técnico: kit de versões vetoriais, anatomia e significado de cada traço, malha construtiva, regras de uso e 6 aplicações reais de negócio.</p>
+  </div>
+</header>
+
+<nav class="bar">
+  <div class="wrap">
+    <div class="tabs">
+      <button class="tab active" data-view="all">Ver todas (RX30 · RX45 · Tactta)</button>
+      <button class="tab" data-view="rx30">RX30</button>
+      <button class="tab" data-view="rx45">RX45</button>
+      <button class="tab" data-view="tactta">Tactta</button>
+    </div>
+    <span class="bar-note">24 SVGs salvos em 09_Branding/logos_oficiais/</span>
+  </div>
+</nav>
+
+<main>
+  
+  <section class="brand-chapter" id="sec-rx30" data-chapter="rx30">
+    <div class="chapter-banner" style="background:#0E0E10;color:#F6F5F2;">
+      <div class="wrap ch-head">
+        <div>
+          <p class="eyebrow" style="color:#E54826;">Telemetria, Ritmo e Prestação de Contas</p>
+          <h2 style="font-family:'Space Grotesk', sans-serif;">RX30</h2>
+          <p class="ch-tag">Raio-X real. Receita em ciclos de 30 dias.</p>
+        </div>
+        <div class="ch-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#F6F5F2">RX<tspan fill="#E54826">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9A9AA3">COMPANY</text></svg></div>
+      </div>
+    </div>
+
+    <div class="wrap ch-content">
+
+      <!-- BLOCO A: FAMÍLIA DE VERSÕES -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#E54826;">01</span>
+          <div>
+            <h3>Família oficial da logo (versões de uso)</h3>
+            <p>Conjunto completo em SVG vetorial: principal horizontal, empilhada vertical, símbolo 1:1 e aplicações monocromáticas.</p>
+          </div>
+        </div>
+        <div class="logo-matrix">
+          <div class="lm-tile" style="background:#0E0E10;color:#9E9EA8;">
+            <span class="lm-lbl">Horizontal · Fundo escuro</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#F6F5F2">RX<tspan fill="#E54826">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9A9AA3">COMPANY</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#F6F5F2;color:#6E6E77;">
+            <span class="lm-lbl">Horizontal · Fundo claro</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#0E0E10" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#0E0E10" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#0E0E10" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#0E0E10"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#0E0E10">RX<tspan fill="#E54826">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#6E6E77">COMPANY</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#0E0E10;color:#9E9EA8;">
+            <span class="lm-lbl">Vertical · Escuro</span>
+            <div class="lm-v"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 184" fill="none"><g transform="translate(70,10)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></g><text x="110" y="142" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#F6F5F2">RX<tspan fill="#E54826">30</tspan></text><text x="110" y="166" text-anchor="middle" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.4" fill="#9A9AA3">COMPANY</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#F6F5F2;color:#6E6E77;">
+            <span class="lm-lbl">Vertical · Claro</span>
+            <div class="lm-v"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 184" fill="none"><g transform="translate(70,10)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#0E0E10" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#0E0E10" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#0E0E10" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#0E0E10"/></g><text x="110" y="142" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#0E0E10">RX<tspan fill="#E54826">30</tspan></text><text x="110" y="166" text-anchor="middle" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.4" fill="#6E6E77">COMPANY</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#FFFFFF;color:#6E6E77;">
+            <span class="lm-lbl">Monocromática · Preto</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#0E0E10" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#0E0E10" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#0E0E10" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#0E0E10" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#0E0E10"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#0E0E10">RX<tspan fill="#0E0E10">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#0E0E10">COMPANY</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#0E0E10;color:#9E9EA8;">
+            <span class="lm-lbl">Monocromática · Branco</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#FFFFFF" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#FFFFFF" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#FFFFFF" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#FFFFFF" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#FFFFFF"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#FFFFFF">RX<tspan fill="#FFFFFF">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#FFFFFF">COMPANY</text></svg></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCO B: SIGNIFICADO E ANATOMIA -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#E54826;">02</span>
+          <div>
+            <h3>Significado e diagramação construtiva</h3>
+            <p>Malha modular, área de proteção obrigatória (1x), proporções entre símbolo e tipografia e leitura de cada elemento.</p>
+          </div>
+        </div>
+
+        <div class="blueprint-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" fill="none" style="width:100%;height:auto;display:block;">
+  <rect width="680" height="260" rx="12" fill="#FAF9F5" stroke="#E2DFD6"/>
+  <line x1="40" y1="20" x2="40" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="60" y1="20" x2="60" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="80" y1="20" x2="80" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="100" y1="20" x2="100" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="120" y1="20" x2="120" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="140" y1="20" x2="140" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="160" y1="20" x2="160" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="180" y1="20" x2="180" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="200" y1="20" x2="200" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="220" y1="20" x2="220" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="240" y1="20" x2="240" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="260" y1="20" x2="260" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="280" y1="20" x2="280" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="300" y1="20" x2="300" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="320" y1="20" x2="320" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="340" y1="20" x2="340" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="360" y1="20" x2="360" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="380" y1="20" x2="380" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="400" y1="20" x2="400" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="420" y1="20" x2="420" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="440" y1="20" x2="440" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="460" y1="20" x2="460" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="480" y1="20" x2="480" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="500" y1="20" x2="500" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="520" y1="20" x2="520" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="540" y1="20" x2="540" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="560" y1="20" x2="560" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="580" y1="20" x2="580" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="600" y1="20" x2="600" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="620" y1="20" x2="620" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="640" y1="20" x2="640" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="20" x2="640" y2="20" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="40" x2="640" y2="40" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="60" x2="640" y2="60" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="80" x2="640" y2="80" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="100" x2="640" y2="100" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="120" x2="640" y2="120" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="140" x2="640" y2="140" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="160" x2="640" y2="160" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="180" x2="640" y2="180" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="200" x2="640" y2="200" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="220" x2="640" y2="220" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="240" x2="640" y2="240" stroke="#E6E3DA" stroke-width="0.7"/>
+  <!-- Zona de proteção (Clear space = 1x = 20px ao redor da caixa da marca) -->
+  <rect x="96" y="56" width="488" height="148" fill="none" stroke="#E54826" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <!-- Bloco 1x de referência no canto -->
+  <rect x="96" y="56" width="24" height="24" fill="#E54826" fill-opacity="0.16" stroke="#E54826" stroke-width="1"/>
+  <text x="108" y="72" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="800" fill="#E54826">x</text>
+  <rect x="560" y="180" width="24" height="24" fill="#E54826" fill-opacity="0.16" stroke="#E54826" stroke-width="1"/>
+  <text x="572" y="196" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="800" fill="#E54826">x</text>
+
+  <!-- Caixa da marca (símbolo + gap + wordmark) -->
+  <rect x="120" y="80" width="100" height="100" fill="none" stroke="#0E0E10" stroke-width="0.9" stroke-opacity="0.35" stroke-dasharray="2,2"/>
+  <rect x="220" y="80" width="28" height="100" fill="#E54826" fill-opacity="0.08"/>
+  <text x="234" y="196" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#E54826">1.4x</text>
+
+  <!-- Cota horizontal total -->
+  <line x1="120" y1="224" x2="560" y2="224" stroke="#0E0E10" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="120" y1="219" x2="120" y2="229" stroke="#0E0E10" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="560" y1="219" x2="560" y2="229" stroke="#0E0E10" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="340" y="238" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#62605A">LARGURA CONSTRUTIVA 18x · RESPIRO MÍNIMO 1x EM TODOS OS LADOS</text>
+
+  <!-- Cota vertical do símbolo -->
+  <line x1="74" y1="80" x2="74" y2="180" stroke="#0E0E10" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="69" y1="80" x2="79" y2="80" stroke="#0E0E10" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="69" y1="180" x2="79" y2="180" stroke="#0E0E10" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="58" y="134" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#62605A">4x</text>
+
+  <!-- Símbolo escalado 1.25x (80 -> 100) em (120,80) -->
+  <g transform="translate(120,80) scale(1.25)">
+    <path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#0E0E10" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#0E0E10" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#0E0E10" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#0E0E10"/>
+  </g>
+
+  <!-- Wordmark alinhado à malha -->
+  <text x="252" y="144" font-family="'Space Grotesk',Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#0E0E10">RX<tspan fill="#E54826">30</tspan></text><text x="254" y="168" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="3.8" fill="#6E6E77">COMPANY</text>
+
+  <line x1="145" y1="96" x2="145" y2="36" stroke="#E54826" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="145" cy="96" r="3.2" fill="#E54826"/><rect x="134" y="25" width="22" height="22" rx="11" fill="#E54826"/><text x="145" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">1</text><line x1="180" y1="120" x2="218" y2="36" stroke="#E54826" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="180" cy="120" r="3.2" fill="#E54826"/><rect x="207" y="25" width="22" height="22" rx="11" fill="#E54826"/><text x="218" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">2</text><line x1="392" y1="108" x2="430" y2="36" stroke="#E54826" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="392" cy="108" r="3.2" fill="#E54826"/><rect x="419" y="25" width="22" height="22" rx="11" fill="#E54826"/><text x="430" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">3</text><line x1="330" y1="168" x2="480" y2="198" stroke="#E54826" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="330" cy="168" r="3.2" fill="#E54826"/><rect x="469" y="187" width="22" height="22" rx="11" fill="#E54826"/><text x="480" y="202" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">4</text>
+</svg>
+        </div>
+
+        <div class="anat-grid">
+          <div class="anat-item"><h4>1. Os 4 arcos do anel</h4><p>Representam os 4 sprints semanais de cada ciclo de 30 dias. O quarto arco em Vermelho-Sinal marca o fechamento mensal com o Raio-X de resultados.</p></div><div class="anat-item"><h4>2. O X central cruzado</h4><p>Traduz o diagnóstico de precisão (Raio-X do funil) e a equação que sustenta a agência: Receita × Execução.</p></div><div class="anat-item"><h4>3. Destaque numérico 30</h4><p>Cria memória imediata de ritmo e transparência: o cliente sabe que a operação presta contas em ciclos fechados, sem sumir durante o mês.</p></div><div class="anat-item"><h4>4. Assinatura institucional</h4><p>O descritor COMPANY em caixa alta com espaçamento aberto ancora o código curto no universo executivo de negócios.</p></div>
+        </div>
+
+        <div class="rules-split">
+          <dl class="spec-list">
+            <div class="spec-row"><dt>Proporção da marca</dt><dd>Malha construtiva de 18x de largura por 4x de altura do símbolo; espaçamento fixo de 1,4x entre ícone e wordmark.</dd></div><div class="spec-row"><dt>Área de proteção (respiro)</dt><dd>Margem mínima de 1x em todos os quatro lados. Nenhum texto, borda ou elemento gráfico pode invadir a zona pontilhada.</dd></div><div class="spec-row"><dt>Redução mínima</dt><dd>Horizontal: mínimo 120 px (digital) ou 28 mm (impresso). Símbolo isolado 1:1: mínimo 24 px ou 8 mm.</dd></div><div class="spec-row"><dt>Quando usar cada versão</dt><dd>Horizontal escura em apresentações e propostas; horizontal clara em documentos; vertical em brindes e capas quadradas; símbolo 1:1 em avatares e favicon.</dd></div>
+          </dl>
+          <div class="min-and-dont">
+            <div class="min-box">
+              <h4>Redução mínima aprovada</h4>
+              <div class="min-row">
+                <div>
+                  <div style="width:128px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#0E0E10" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#0E0E10" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#0E0E10" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#0E0E10" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#0E0E10"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#0E0E10">RX<tspan fill="#E54826">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#6E6E77">COMPANY</text></svg></div>
+                  <span>Horizontal · mín. 120 px / 28 mm</span>
+                </div>
+                <div>
+                  <div style="width:28px;height:28px;background:#0E0E10;border-radius:6px;padding:4px;display:grid;place-items:center;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></svg></div>
+                  <span>Símbolo · mín. 24 px / 8 mm</span>
+                </div>
+              </div>
+            </div>
+            <div class="dont-box">
+              <h4>Usos incorretos (nunca fazer)</h4>
+              <ul>
+                <li>Não esticar, achatar ou alterar o espaçamento entre símbolo e texto.</li>
+                <li>Não aplicar sobre fundo azul, degradês neon ou fotos sem contraste.</li>
+                <li>Não adicionar sombra projetada, contorno externo ou brilho 3D.</li>
+                <li>Não trocar a cor de assinatura fora da paleta oficial da marca.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCO C: 6 CASOS DE USO E APLICAÇÕES REAIS -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#E54826;">03</span>
+          <div>
+            <h3>Casos de uso e aplicações reais</h3>
+            <p>Seis pontos de contato reais da operação comercial e de marketing para avaliar presença da marca no dia a dia.</p>
+          </div>
+        </div>
+
+        <div class="apps-grid">
+
+          <!-- APP 1: CAPA DE PROPOSTA / SLIDE 16:9 -->
+          <div class="app-card">
+            <div class="app-cap">Caso 1 · Capa de Proposta e Deck Executivo</div>
+            <div class="app-stage">
+              <div class="m-slide" style="background:#0E0E10;color:#F6F5F2;">
+                <div class="m-slide-top">
+                  <div style="width:28px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></svg></div>
+                  <span style="color:#E54826;">RAIO-X DO MÊS · CICLO 01</span>
+                </div>
+                <div>
+                  <h4 style="font-family:'Space Grotesk', sans-serif;">Diagnóstico de Aquisição e Plano de 30 Dias</h4>
+                  <p>Operação orientada por IA e governança humana para transformar mídia em receita previsível.</p>
+                </div>
+                <div class="m-slide-ft">
+                  <span>RX30 COMPANY</span>
+                  <span>rx30.com.br</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 2: PERFIL INSTAGRAM / SOCIAL -->
+          <div class="app-card">
+            <div class="app-cap">Caso 2 · Perfil do Instagram (Avatar 1:1 + Bio)</div>
+            <div class="app-stage">
+              <div class="m-ig">
+                <div class="ig-top">
+                  <div class="ig-av" style="background:#0E0E10;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></svg></div>
+                  <div class="ig-meta">
+                    <b>@rx30company</b>
+                    <span style="color:#E54826;font-weight:700;">RX30 Company</span>
+                    <small>Marketing · IA · Receita</small>
+                  </div>
+                </div>
+                <p class="ig-bio">Operação de marketing e receita guiada por IA. Ciclos fechados de 30 dias, 4 sprints e Raio-X em cima de MQL, SQL e faturamento.</p>
+                <div class="ig-link" style="color:#E54826;">rx30.com.br</div>
+                <div class="ig-hls"><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#E54826;background:#F6F5F2;color:#0E0E10;">RA</div><span>Raio-X</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#E54826;background:#F6F5F2;color:#0E0E10;">CI</div><span>Ciclo 30</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#E54826;background:#F6F5F2;color:#0E0E10;">IA</div><span>IA Ops</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#E54826;background:#F6F5F2;color:#0E0E10;">MÉ</div><span>Método</span></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 3: CARTÃO EXECUTIVO + ASSINATURA DE E-MAIL -->
+          <div class="app-card">
+            <div class="app-cap">Caso 3 · Cartão Executivo (Frente e Verso)</div>
+            <div class="app-stage">
+              <div class="m-cards">
+                <div class="bcard" style="background:#0E0E10;color:#F6F5F2;">
+                  <div style="width:142px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#F6F5F2">RX<tspan fill="#E54826">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9A9AA3">COMPANY</text></svg></div>
+                  <div class="bcard-bar" style="background:#E54826;"></div>
+                </div>
+                <div class="bcard bcard-back" style="background:#F6F5F2;color:#0E0E10;border:1px solid #DDD9CE;">
+                  <div>
+                    <b style="font-family:'Space Grotesk', sans-serif;">Eder Vasconcelos</b>
+                    <span>Head de Operações e Crescimento</span>
+                  </div>
+                  <div class="bcard-info">
+                    <span>contato@rx30.com.br</span>
+                    <span style="color:#E54826;font-weight:700;">rx30.com.br</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 4: ANÚNCIO DE TRÁFEGO PAGO (META / LINKEDIN ADS) -->
+          <div class="app-card">
+            <div class="app-cap">Caso 4 · Criativo de Tráfego Pago (Topo de Funil)</div>
+            <div class="app-stage">
+              <div class="m-ad" style="background:#0E0E10;color:#F6F5F2;">
+                <div class="m-ad-top">
+                  <span class="m-ad-pill" style="background:#E54826;color:#0E0E10;">DIAGNÓSTICO DE RECEITA</span>
+                  <div style="width:24px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></svg></div>
+                </div>
+                <h4 style="font-family:'Space Grotesk', sans-serif;">Pare de queimar verba em agência que entrega clique, mas não presta contas do faturamento.</h4>
+                <p>4 sprints por mês, velocidade de IA na produção e Raio-X real sobre MQL, SQL e caixa.</p>
+                <div class="m-ad-cta" style="border-color:#E54826;color:#E54826;">Agendar Raio-X da operação →</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 5: PAINEL / RELATÓRIO RAIO-X DO MÊS -->
+          <div class="app-card">
+            <div class="app-cap">Caso 5 · Interface de Relatório Raio-X do Cliente</div>
+            <div class="app-stage">
+              <div class="m-dash" style="background:#F6F5F2;border:1px solid #DFDCD3;">
+                <div class="md-bar" style="background:#0E0E10;color:#F6F5F2;">
+                  <div style="width:94px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#F6F5F2">RX<tspan fill="#E54826">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9A9AA3">COMPANY</text></svg></div>
+                  <span style="color:#E54826;">RAIO-X · ESTRUTURA</span>
+                </div>
+                <div class="md-kpis">
+                  <div class="md-k"><small>ETAPA 1</small><b style="font-family:'Space Grotesk', sans-serif;">MQL</b><span>Lead qualificado</span></div>
+                  <div class="md-k"><small>ETAPA 2</small><b style="font-family:'Space Grotesk', sans-serif;">SQL</b><span>Oportunidade real</span></div>
+                  <div class="md-k" style="border-color:#E54826;"><small style="color:#E54826;">META FINAL</small><b style="font-family:'Space Grotesk', sans-serif;color:#E54826;">CAIXA</b><span>Receita auditada</span></div>
+                </div>
+                <div class="md-sprints">
+                  <span style="background:#0E0E10;color:#F6F5F2;">Sprint 1 · Setup</span>
+                  <span style="background:#0E0E10;color:#F6F5F2;">Sprint 2 · Testes</span>
+                  <span style="background:#0E0E10;color:#F6F5F2;">Sprint 3 · Escala</span>
+                  <span style="background:#E54826;color:#FFFFFF;">Sprint 4 · Raio-X</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 6: KIT FÍSICO (VESTUÁRIO + CADERNO EXECUTIVO) -->
+          <div class="app-card">
+            <div class="app-cap">Caso 6 · Presença Física (Camiseta + Caderno de Reunião)</div>
+            <div class="app-stage">
+              <div class="m-phys">
+                <div class="phys-tee" style="background:#0E0E10;color:#F6F5F2;">
+                  <div class="tee-neck"></div>
+                  <div class="tee-chest"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="butt"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5" stroke-linecap="butt"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></svg></div>
+                  <span class="phys-lbl">Camiseta preta · peito esquerdo</span>
+                </div>
+                <div class="phys-book" style="background:#1A1A1F;color:#F6F5F2;border-left:6px solid #E54826;">
+                  <div class="book-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 184" fill="none"><g transform="translate(70,10)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></g><text x="110" y="142" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#F6F5F2">RX<tspan fill="#E54826">30</tspan></text><text x="110" y="166" text-anchor="middle" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.4" fill="#9A9AA3">COMPANY</text></svg></div>
+                  <span class="phys-lbl">Caderno capa dura · reuniões</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="brand-chapter" id="sec-rx45" data-chapter="rx45">
+    <div class="chapter-banner" style="background:#101112;color:#F7F6F2;">
+      <div class="wrap ch-head">
+        <div>
+          <p class="eyebrow" style="color:#D49B2A;">Precisão Diagnóstica e Curva de 45°</p>
+          <h2 style="font-family:'Outfit', sans-serif;">RX45</h2>
+          <p class="ch-tag">Precisão no diagnóstico. Receita em 45 graus.</p>
+        </div>
+        <div class="ch-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#F7F6F2">RX<tspan fill="#D49B2A">45</tspan><tspan font-size="24" dy="-16" fill="#D49B2A">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9B9E9F">GROWTH &amp; AI</text></svg></div>
+      </div>
+    </div>
+
+    <div class="wrap ch-content">
+
+      <!-- BLOCO A: FAMÍLIA DE VERSÕES -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#B8811B;">01</span>
+          <div>
+            <h3>Família oficial da logo (versões de uso)</h3>
+            <p>Conjunto completo em SVG vetorial: principal horizontal, empilhada vertical, símbolo 1:1 e aplicações monocromáticas.</p>
+          </div>
+        </div>
+        <div class="logo-matrix">
+          <div class="lm-tile" style="background:#101112;color:#9E9FA4;">
+            <span class="lm-lbl">Horizontal · Fundo escuro</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#F7F6F2">RX<tspan fill="#D49B2A">45</tspan><tspan font-size="24" dy="-16" fill="#D49B2A">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9B9E9F">GROWTH &amp; AI</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#F7F6F2;color:#6A6D72;">
+            <span class="lm-lbl">Horizontal · Fundo claro</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#101112" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#101112" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#101112">RX<tspan fill="#B8811B">45</tspan><tspan font-size="24" dy="-16" fill="#B8811B">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#6A6D72">GROWTH &amp; AI</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#101112;color:#9E9FA4;">
+            <span class="lm-lbl">Vertical · Escuro</span>
+            <div class="lm-v"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 184" fill="none"><g transform="translate(70,10)"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/></g><text x="114" y="142" text-anchor="middle" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#F7F6F2">RX<tspan fill="#D49B2A">45</tspan><tspan font-size="22" dy="-15" fill="#D49B2A">°</tspan></text><text x="110" y="166" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9B9E9F">GROWTH &amp; AI</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#F7F6F2;color:#6A6D72;">
+            <span class="lm-lbl">Vertical · Claro</span>
+            <div class="lm-v"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 184" fill="none"><g transform="translate(70,10)"><path d="M12 68 V12 H68" stroke="#101112" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#101112" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/></g><text x="114" y="142" text-anchor="middle" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#101112">RX<tspan fill="#B8811B">45</tspan><tspan font-size="22" dy="-15" fill="#B8811B">°</tspan></text><text x="110" y="166" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#6A6D72">GROWTH &amp; AI</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#FFFFFF;color:#6A6D72;">
+            <span class="lm-lbl">Monocromática · Preto</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#101112" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#101112" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#101112" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#101112" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#101112">RX<tspan fill="#101112">45</tspan><tspan font-size="24" dy="-16" fill="#101112">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#101112">GROWTH &amp; AI</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#101112;color:#9E9FA4;">
+            <span class="lm-lbl">Monocromática · Branco</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#FFFFFF">RX<tspan fill="#FFFFFF">45</tspan><tspan font-size="24" dy="-16" fill="#FFFFFF">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#FFFFFF">GROWTH &amp; AI</text></svg></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCO B: SIGNIFICADO E ANATOMIA -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#B8811B;">02</span>
+          <div>
+            <h3>Significado e diagramação construtiva</h3>
+            <p>Malha modular, área de proteção obrigatória (1x), proporções entre símbolo e tipografia e leitura de cada elemento.</p>
+          </div>
+        </div>
+
+        <div class="blueprint-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" fill="none" style="width:100%;height:auto;display:block;">
+  <rect width="680" height="260" rx="12" fill="#FAF9F5" stroke="#E2DFD6"/>
+  <line x1="40" y1="20" x2="40" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="60" y1="20" x2="60" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="80" y1="20" x2="80" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="100" y1="20" x2="100" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="120" y1="20" x2="120" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="140" y1="20" x2="140" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="160" y1="20" x2="160" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="180" y1="20" x2="180" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="200" y1="20" x2="200" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="220" y1="20" x2="220" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="240" y1="20" x2="240" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="260" y1="20" x2="260" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="280" y1="20" x2="280" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="300" y1="20" x2="300" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="320" y1="20" x2="320" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="340" y1="20" x2="340" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="360" y1="20" x2="360" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="380" y1="20" x2="380" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="400" y1="20" x2="400" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="420" y1="20" x2="420" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="440" y1="20" x2="440" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="460" y1="20" x2="460" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="480" y1="20" x2="480" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="500" y1="20" x2="500" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="520" y1="20" x2="520" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="540" y1="20" x2="540" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="560" y1="20" x2="560" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="580" y1="20" x2="580" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="600" y1="20" x2="600" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="620" y1="20" x2="620" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="640" y1="20" x2="640" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="20" x2="640" y2="20" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="40" x2="640" y2="40" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="60" x2="640" y2="60" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="80" x2="640" y2="80" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="100" x2="640" y2="100" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="120" x2="640" y2="120" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="140" x2="640" y2="140" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="160" x2="640" y2="160" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="180" x2="640" y2="180" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="200" x2="640" y2="200" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="220" x2="640" y2="220" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="240" x2="640" y2="240" stroke="#E6E3DA" stroke-width="0.7"/>
+  <!-- Zona de proteção (Clear space = 1x = 20px ao redor da caixa da marca) -->
+  <rect x="96" y="56" width="488" height="148" fill="none" stroke="#B8811B" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <!-- Bloco 1x de referência no canto -->
+  <rect x="96" y="56" width="24" height="24" fill="#B8811B" fill-opacity="0.16" stroke="#B8811B" stroke-width="1"/>
+  <text x="108" y="72" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="800" fill="#B8811B">x</text>
+  <rect x="560" y="180" width="24" height="24" fill="#B8811B" fill-opacity="0.16" stroke="#B8811B" stroke-width="1"/>
+  <text x="572" y="196" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="800" fill="#B8811B">x</text>
+
+  <!-- Caixa da marca (símbolo + gap + wordmark) -->
+  <rect x="120" y="80" width="100" height="100" fill="none" stroke="#101112" stroke-width="0.9" stroke-opacity="0.35" stroke-dasharray="2,2"/>
+  <rect x="220" y="80" width="28" height="100" fill="#B8811B" fill-opacity="0.08"/>
+  <text x="234" y="196" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#B8811B">1.4x</text>
+
+  <!-- Cota horizontal total -->
+  <line x1="120" y1="224" x2="560" y2="224" stroke="#101112" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="120" y1="219" x2="120" y2="229" stroke="#101112" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="560" y1="219" x2="560" y2="229" stroke="#101112" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="340" y="238" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#62605A">LARGURA CONSTRUTIVA 18x · RESPIRO MÍNIMO 1x EM TODOS OS LADOS</text>
+
+  <!-- Cota vertical do símbolo -->
+  <line x1="74" y1="80" x2="74" y2="180" stroke="#101112" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="69" y1="80" x2="79" y2="80" stroke="#101112" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="69" y1="180" x2="79" y2="180" stroke="#101112" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="58" y="134" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#62605A">4x</text>
+
+  <!-- Símbolo escalado 1.25x (80 -> 100) em (120,80) -->
+  <g transform="translate(120,80) scale(1.25)">
+    <path d="M12 68 V12 H68" stroke="#101112" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#101112" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/>
+  </g>
+
+  <!-- Wordmark alinhado à malha -->
+  <text x="252" y="144" font-family="'Outfit',Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1" fill="#101112">RX<tspan fill="#B8811B">45</tspan><tspan font-size="28" dy="-20" fill="#B8811B">°</tspan></text><text x="254" y="168" font-family="'Inter',Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="3.8" fill="#6A6D72">GROWTH &amp; AI</text>
+
+  <line x1="136" y1="95" x2="136" y2="36" stroke="#B8811B" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="136" cy="95" r="3.2" fill="#B8811B"/><rect x="125" y="25" width="22" height="22" rx="11" fill="#B8811B"/><text x="136" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">1</text><line x1="192" y1="104" x2="224" y2="36" stroke="#B8811B" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="192" cy="104" r="3.2" fill="#B8811B"/><rect x="213" y="25" width="22" height="22" rx="11" fill="#B8811B"/><text x="224" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">2</text><line x1="408" y1="102" x2="444" y2="36" stroke="#B8811B" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="408" cy="102" r="3.2" fill="#B8811B"/><rect x="433" y="25" width="22" height="22" rx="11" fill="#B8811B"/><text x="444" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">3</text><line x1="200" y1="162" x2="480" y2="198" stroke="#B8811B" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="200" cy="162" r="3.2" fill="#B8811B"/><rect x="469" y="187" width="22" height="22" rx="11" fill="#B8811B"/><text x="480" y="202" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">4</text>
+</svg>
+        </div>
+
+        <div class="anat-grid">
+          <div class="anat-item"><h4>1. Moldura estrutural em L</h4><p>Representa o enquadramento rigoroso do Raio-X: diagnóstico de dados, funil, tracking e gargalos antes de acelerar mídia.</p></div><div class="anat-item"><h4>2. Vetor diagonal exato de 45°</h4><p>O eixo central da marca: ângulo clássico de crescimento constante e sustentável (longe da estagnação em 0° e de picos artificiais em 90°).</p></div><div class="anat-item"><h4>3. Selo de grau (°) no wordmark</h4><p>Detalhe proprietário que transforma o número 45 em assinatura de engenharia e reforça a leitura de trajetória ascendente.</p></div><div class="anat-item"><h4>4. Canto inferior aberto (32%)</h4><p>Rompe a caixa fechada e simboliza saída da inércia e janela real de tração (45 dias = metade de um Quarter).</p></div>
+        </div>
+
+        <div class="rules-split">
+          <dl class="spec-list">
+            <div class="spec-row"><dt>Proporção da marca</dt><dd>Símbolo quadrado 4x × 4x com diagonal rigorosa de 45 graus; distância fixa de 1,4x até o wordmark RX45°.</dd></div><div class="spec-row"><dt>Área de proteção (respiro)</dt><dd>Margem livre obrigatória de 1x em todo o perímetro. O sinal de grau (°) faz parte da caixa de medição.</dd></div><div class="spec-row"><dt>Redução mínima</dt><dd>Horizontal: mínimo 120 px (digital) ou 28 mm (impresso). Símbolo 1:1: mínimo 20 px ou 7 mm (altíssima legibilidade).</dd></div><div class="spec-row"><dt>Quando usar cada versão</dt><dd>Ouro #D49B2A exclusivo sobre fundos escuros; Ouro Queimado #B8811B sobre fundos claros para garantir contraste AA de leitura.</dd></div>
+          </dl>
+          <div class="min-and-dont">
+            <div class="min-box">
+              <h4>Redução mínima aprovada</h4>
+              <div class="min-row">
+                <div>
+                  <div style="width:128px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#101112" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#101112" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#B8811B" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#101112">RX<tspan fill="#B8811B">45</tspan><tspan font-size="24" dy="-16" fill="#B8811B">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#6A6D72">GROWTH &amp; AI</text></svg></div>
+                  <span>Horizontal · mín. 120 px / 28 mm</span>
+                </div>
+                <div>
+                  <div style="width:28px;height:28px;background:#101112;border-radius:6px;padding:4px;display:grid;place-items:center;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/></svg></div>
+                  <span>Símbolo · mín. 24 px / 8 mm</span>
+                </div>
+              </div>
+            </div>
+            <div class="dont-box">
+              <h4>Usos incorretos (nunca fazer)</h4>
+              <ul>
+                <li>Não esticar, achatar ou alterar o espaçamento entre símbolo e texto.</li>
+                <li>Não aplicar sobre fundo azul, degradês neon ou fotos sem contraste.</li>
+                <li>Não adicionar sombra projetada, contorno externo ou brilho 3D.</li>
+                <li>Não trocar a cor de assinatura fora da paleta oficial da marca.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCO C: 6 CASOS DE USO E APLICAÇÕES REAIS -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#B8811B;">03</span>
+          <div>
+            <h3>Casos de uso e aplicações reais</h3>
+            <p>Seis pontos de contato reais da operação comercial e de marketing para avaliar presença da marca no dia a dia.</p>
+          </div>
+        </div>
+
+        <div class="apps-grid">
+
+          <!-- APP 1: CAPA DE PROPOSTA / SLIDE 16:9 -->
+          <div class="app-card">
+            <div class="app-cap">Caso 1 · Capa de Proposta e Deck Executivo</div>
+            <div class="app-stage">
+              <div class="m-slide" style="background:#101112;color:#F7F6F2;">
+                <div class="m-slide-top">
+                  <div style="width:28px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/></svg></div>
+                  <span style="color:#D49B2A;">PLANO DE TRAJETÓRIA · 45°</span>
+                </div>
+                <div>
+                  <h4 style="font-family:'Outfit', sans-serif;">Engenharia de Crescimento e Escala Sustentável</h4>
+                  <p>Diagnóstico de precisão, sprints acelerados por IA e evolução auditável de MQL, SQL e caixa.</p>
+                </div>
+                <div class="m-slide-ft">
+                  <span>RX45 GROWTH & AI</span>
+                  <span>rx45.com.br</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 2: PERFIL INSTAGRAM / SOCIAL -->
+          <div class="app-card">
+            <div class="app-cap">Caso 2 · Perfil do Instagram (Avatar 1:1 + Bio)</div>
+            <div class="app-stage">
+              <div class="m-ig">
+                <div class="ig-top">
+                  <div class="ig-av" style="background:#101112;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/></svg></div>
+                  <div class="ig-meta">
+                    <b>@rx45company</b>
+                    <span style="color:#B8811B;font-weight:700;">RX45 Growth & AI</span>
+                    <small>Marketing · IA · Receita</small>
+                  </div>
+                </div>
+                <p class="ig-bio">Inteligência diagnóstica e execução acelerada por IA para colocar a receita da sua empresa em trajetória contínua de 45 graus.</p>
+                <div class="ig-link" style="color:#B8811B;">rx45.com.br</div>
+                <div class="ig-hls"><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#B8811B;background:#F7F6F2;color:#101112;">RA</div><span>Raio-X</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#B8811B;background:#F7F6F2;color:#101112;">ÂN</div><span>Ângulo 45°</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#B8811B;background:#F7F6F2;color:#101112;">IA</div><span>IA Ops</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#B8811B;background:#F7F6F2;color:#101112;">QU</div><span>Quarter</span></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 3: CARTÃO EXECUTIVO + ASSINATURA DE E-MAIL -->
+          <div class="app-card">
+            <div class="app-cap">Caso 3 · Cartão Executivo (Frente e Verso)</div>
+            <div class="app-stage">
+              <div class="m-cards">
+                <div class="bcard" style="background:#101112;color:#F7F6F2;">
+                  <div style="width:142px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#F7F6F2">RX<tspan fill="#D49B2A">45</tspan><tspan font-size="24" dy="-16" fill="#D49B2A">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9B9E9F">GROWTH &amp; AI</text></svg></div>
+                  <div class="bcard-bar" style="background:#D49B2A;"></div>
+                </div>
+                <div class="bcard bcard-back" style="background:#F7F6F2;color:#101112;border:1px solid #DDD9CE;">
+                  <div>
+                    <b style="font-family:'Outfit', sans-serif;">Eder Vasconcelos</b>
+                    <span>Head de Estratégia e Escala</span>
+                  </div>
+                  <div class="bcard-info">
+                    <span>contato@rx45.com.br</span>
+                    <span style="color:#B8811B;font-weight:700;">rx45.com.br</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 4: ANÚNCIO DE TRÁFEGO PAGO (META / LINKEDIN ADS) -->
+          <div class="app-card">
+            <div class="app-cap">Caso 4 · Criativo de Tráfego Pago (Topo de Funil)</div>
+            <div class="app-stage">
+              <div class="m-ad" style="background:#101112;color:#F7F6F2;">
+                <div class="m-ad-top">
+                  <span class="m-ad-pill" style="background:#D49B2A;color:#101112;">DIAGNÓSTICO DE RECEITA</span>
+                  <div style="width:24px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/></svg></div>
+                </div>
+                <h4 style="font-family:'Outfit', sans-serif;">Nem milagre em 30 dias, nem consultoria que enrola 6 meses.</h4>
+                <p>Raio-X cirúrgico do funil + velocidade de IA para colocar sua receita em ângulo constante de 45 graus.</p>
+                <div class="m-ad-cta" style="border-color:#D49B2A;color:#D49B2A;">Agendar Raio-X da operação →</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 5: PAINEL / RELATÓRIO RAIO-X DO MÊS -->
+          <div class="app-card">
+            <div class="app-cap">Caso 5 · Interface de Relatório Raio-X do Cliente</div>
+            <div class="app-stage">
+              <div class="m-dash" style="background:#F7F6F2;border:1px solid #DFDCD3;">
+                <div class="md-bar" style="background:#101112;color:#F7F6F2;">
+                  <div style="width:94px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#F7F6F2">RX<tspan fill="#D49B2A">45</tspan><tspan font-size="24" dy="-16" fill="#D49B2A">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9B9E9F">GROWTH &amp; AI</text></svg></div>
+                  <span style="color:#D49B2A;">RAIO-X · ESTRUTURA</span>
+                </div>
+                <div class="md-kpis">
+                  <div class="md-k"><small>ETAPA 1</small><b style="font-family:'Outfit', sans-serif;">MQL</b><span>Lead qualificado</span></div>
+                  <div class="md-k"><small>ETAPA 2</small><b style="font-family:'Outfit', sans-serif;">SQL</b><span>Oportunidade real</span></div>
+                  <div class="md-k" style="border-color:#B8811B;"><small style="color:#B8811B;">META FINAL</small><b style="font-family:'Outfit', sans-serif;color:#B8811B;">CAIXA</b><span>Receita auditada</span></div>
+                </div>
+                <div class="md-sprints">
+                  <span style="background:#101112;color:#F7F6F2;">Sprint 1 · Setup</span>
+                  <span style="background:#101112;color:#F7F6F2;">Sprint 2 · Testes</span>
+                  <span style="background:#101112;color:#F7F6F2;">Sprint 3 · Escala</span>
+                  <span style="background:#B8811B;color:#FFFFFF;">Sprint 4 · Raio-X</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 6: KIT FÍSICO (VESTUÁRIO + CADERNO EXECUTIVO) -->
+          <div class="app-card">
+            <div class="app-cap">Caso 6 · Presença Física (Camiseta + Caderno de Reunião)</div>
+            <div class="app-stage">
+              <div class="m-phys">
+                <div class="phys-tee" style="background:#101112;color:#F7F6F2;">
+                  <div class="tee-neck"></div>
+                  <div class="tee-chest"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/></svg></div>
+                  <span class="phys-lbl">Camiseta preta · peito esquerdo</span>
+                </div>
+                <div class="phys-book" style="background:#1B1D20;color:#F7F6F2;border-left:6px solid #D49B2A;">
+                  <div class="book-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 184" fill="none"><g transform="translate(70,10)"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/></g><text x="114" y="142" text-anchor="middle" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#F7F6F2">RX<tspan fill="#D49B2A">45</tspan><tspan font-size="22" dy="-15" fill="#D49B2A">°</tspan></text><text x="110" y="166" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9B9E9F">GROWTH &amp; AI</text></svg></div>
+                  <span class="phys-lbl">Caderno capa dura · reuniões</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="brand-chapter" id="sec-tactta" data-chapter="tactta">
+    <div class="chapter-banner" style="background:#121210;color:#F5F3EE;">
+      <div class="wrap ch-head">
+        <div>
+          <p class="eyebrow" style="color:#2AA87B;">Firma Executiva de Operação Tática</p>
+          <h2 style="font-family:'Manrope', sans-serif;">Tactta</h2>
+          <p class="ch-tag">Velocidade de IA. Rigor de diretoria.</p>
+        </div>
+        <div class="ch-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#F5F3EE">TAC<tspan fill="#2AA87B">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#9E9B92">REVENUE &amp; AI OPS</text></svg></div>
+      </div>
+    </div>
+
+    <div class="wrap ch-content">
+
+      <!-- BLOCO A: FAMÍLIA DE VERSÕES -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#145943;">01</span>
+          <div>
+            <h3>Família oficial da logo (versões de uso)</h3>
+            <p>Conjunto completo em SVG vetorial: principal horizontal, empilhada vertical, símbolo 1:1 e aplicações monocromáticas.</p>
+          </div>
+        </div>
+        <div class="logo-matrix">
+          <div class="lm-tile" style="background:#121210;color:#9E9B92;">
+            <span class="lm-lbl">Horizontal · Fundo escuro</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#F5F3EE">TAC<tspan fill="#2AA87B">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#9E9B92">REVENUE &amp; AI OPS</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#F5F3EE;color:#6C6960;">
+            <span class="lm-lbl">Horizontal · Fundo claro</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#121210"/><rect x="24" y="23" width="10" height="45" fill="#121210"/><rect x="46" y="23" width="10" height="45" fill="#121210"/><rect x="34" y="34" width="12" height="8" fill="#145943"/><rect x="10" y="60" width="10" height="8" fill="#145943"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#121210">TAC<tspan fill="#145943">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#6C6960">REVENUE &amp; AI OPS</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#121210;color:#9E9B92;">
+            <span class="lm-lbl">Vertical · Escuro</span>
+            <div class="lm-v"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 184" fill="none"><g transform="translate(80,10)"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></g><text x="120" y="142" text-anchor="middle" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="2.4" fill="#F5F3EE">TAC<tspan fill="#2AA87B">TT</tspan>A</text><text x="120" y="166" text-anchor="middle" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="#9E9B92">REVENUE &amp; AI OPS</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#F5F3EE;color:#6C6960;">
+            <span class="lm-lbl">Vertical · Claro</span>
+            <div class="lm-v"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 184" fill="none"><g transform="translate(80,10)"><rect x="10" y="14" width="60" height="9" fill="#121210"/><rect x="24" y="23" width="10" height="45" fill="#121210"/><rect x="46" y="23" width="10" height="45" fill="#121210"/><rect x="34" y="34" width="12" height="8" fill="#145943"/><rect x="10" y="60" width="10" height="8" fill="#145943"/></g><text x="120" y="142" text-anchor="middle" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="2.4" fill="#121210">TAC<tspan fill="#145943">TT</tspan>A</text><text x="120" y="166" text-anchor="middle" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="#6C6960">REVENUE &amp; AI OPS</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#FFFFFF;color:#6C6960;">
+            <span class="lm-lbl">Monocromática · Preto</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#121210"/><rect x="24" y="23" width="10" height="45" fill="#121210"/><rect x="46" y="23" width="10" height="45" fill="#121210"/><rect x="34" y="34" width="12" height="8" fill="#121210"/><rect x="10" y="60" width="10" height="8" fill="#121210"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#121210">TAC<tspan fill="#121210">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#121210">REVENUE &amp; AI OPS</text></svg></div>
+          </div>
+          <div class="lm-tile" style="background:#121210;color:#9E9B92;">
+            <span class="lm-lbl">Monocromática · Branco</span>
+            <div class="lm-h"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#FFFFFF"/><rect x="24" y="23" width="10" height="45" fill="#FFFFFF"/><rect x="46" y="23" width="10" height="45" fill="#FFFFFF"/><rect x="34" y="34" width="12" height="8" fill="#FFFFFF"/><rect x="10" y="60" width="10" height="8" fill="#FFFFFF"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#FFFFFF">TAC<tspan fill="#FFFFFF">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#FFFFFF">REVENUE &amp; AI OPS</text></svg></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCO B: SIGNIFICADO E ANATOMIA -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#145943;">02</span>
+          <div>
+            <h3>Significado e diagramação construtiva</h3>
+            <p>Malha modular, área de proteção obrigatória (1x), proporções entre símbolo e tipografia e leitura de cada elemento.</p>
+          </div>
+        </div>
+
+        <div class="blueprint-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" fill="none" style="width:100%;height:auto;display:block;">
+  <rect width="680" height="260" rx="12" fill="#FAF9F5" stroke="#E2DFD6"/>
+  <line x1="40" y1="20" x2="40" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="60" y1="20" x2="60" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="80" y1="20" x2="80" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="100" y1="20" x2="100" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="120" y1="20" x2="120" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="140" y1="20" x2="140" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="160" y1="20" x2="160" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="180" y1="20" x2="180" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="200" y1="20" x2="200" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="220" y1="20" x2="220" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="240" y1="20" x2="240" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="260" y1="20" x2="260" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="280" y1="20" x2="280" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="300" y1="20" x2="300" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="320" y1="20" x2="320" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="340" y1="20" x2="340" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="360" y1="20" x2="360" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="380" y1="20" x2="380" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="400" y1="20" x2="400" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="420" y1="20" x2="420" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="440" y1="20" x2="440" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="460" y1="20" x2="460" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="480" y1="20" x2="480" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="500" y1="20" x2="500" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="520" y1="20" x2="520" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="540" y1="20" x2="540" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="560" y1="20" x2="560" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="580" y1="20" x2="580" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="600" y1="20" x2="600" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="620" y1="20" x2="620" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="640" y1="20" x2="640" y2="240" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="20" x2="640" y2="20" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="40" x2="640" y2="40" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="60" x2="640" y2="60" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="80" x2="640" y2="80" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="100" x2="640" y2="100" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="120" x2="640" y2="120" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="140" x2="640" y2="140" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="160" x2="640" y2="160" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="180" x2="640" y2="180" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="200" x2="640" y2="200" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="220" x2="640" y2="220" stroke="#E6E3DA" stroke-width="0.7"/><line x1="40" y1="240" x2="640" y2="240" stroke="#E6E3DA" stroke-width="0.7"/>
+  <!-- Zona de proteção (Clear space = 1x = 20px ao redor da caixa da marca) -->
+  <rect x="96" y="56" width="488" height="148" fill="none" stroke="#145943" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <!-- Bloco 1x de referência no canto -->
+  <rect x="96" y="56" width="24" height="24" fill="#145943" fill-opacity="0.16" stroke="#145943" stroke-width="1"/>
+  <text x="108" y="72" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="800" fill="#145943">x</text>
+  <rect x="560" y="180" width="24" height="24" fill="#145943" fill-opacity="0.16" stroke="#145943" stroke-width="1"/>
+  <text x="572" y="196" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="800" fill="#145943">x</text>
+
+  <!-- Caixa da marca (símbolo + gap + wordmark) -->
+  <rect x="120" y="80" width="100" height="100" fill="none" stroke="#121210" stroke-width="0.9" stroke-opacity="0.35" stroke-dasharray="2,2"/>
+  <rect x="220" y="80" width="28" height="100" fill="#145943" fill-opacity="0.08"/>
+  <text x="234" y="196" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#145943">1.4x</text>
+
+  <!-- Cota horizontal total -->
+  <line x1="120" y1="224" x2="560" y2="224" stroke="#121210" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="120" y1="219" x2="120" y2="229" stroke="#121210" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="560" y1="219" x2="560" y2="229" stroke="#121210" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="340" y="238" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#62605A">LARGURA CONSTRUTIVA 18x · RESPIRO MÍNIMO 1x EM TODOS OS LADOS</text>
+
+  <!-- Cota vertical do símbolo -->
+  <line x1="74" y1="80" x2="74" y2="180" stroke="#121210" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="69" y1="80" x2="79" y2="80" stroke="#121210" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="69" y1="180" x2="79" y2="180" stroke="#121210" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="58" y="134" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="700" fill="#62605A">4x</text>
+
+  <!-- Símbolo escalado 1.25x (80 -> 100) em (120,80) -->
+  <g transform="translate(120,80) scale(1.25)">
+    <rect x="10" y="14" width="60" height="9" fill="#121210"/><rect x="24" y="23" width="10" height="45" fill="#121210"/><rect x="46" y="23" width="10" height="45" fill="#121210"/><rect x="34" y="34" width="12" height="8" fill="#145943"/><rect x="10" y="60" width="10" height="8" fill="#145943"/>
+  </g>
+
+  <!-- Wordmark alinhado à malha -->
+  <text x="252" y="142" font-family="'Manrope',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="2.8" fill="#121210">TAC<tspan fill="#145943">TT</tspan>A</text><text x="254" y="168" font-family="'Manrope',Arial,sans-serif" font-size="12.5" font-weight="600" letter-spacing="3.8" fill="#6C6960">REVENUE &amp; AI OPS</text>
+
+  <line x1="170" y1="96" x2="146" y2="36" stroke="#145943" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="170" cy="96" r="3.2" fill="#145943"/><rect x="135" y="25" width="22" height="22" rx="11" fill="#145943"/><text x="146" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">1</text><line x1="170" y1="128" x2="224" y2="36" stroke="#145943" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="170" cy="128" r="3.2" fill="#145943"/><rect x="213" y="25" width="22" height="22" rx="11" fill="#145943"/><text x="224" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">2</text><line x1="422" y1="108" x2="452" y2="36" stroke="#145943" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="422" cy="108" r="3.2" fill="#145943"/><rect x="441" y="25" width="22" height="22" rx="11" fill="#145943"/><text x="452" y="40" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">3</text><line x1="138" y1="160" x2="480" y2="198" stroke="#145943" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="138" cy="160" r="3.2" fill="#145943"/><rect x="469" y="187" width="22" height="22" rx="11" fill="#145943"/><text x="480" y="202" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">4</text>
+</svg>
+        </div>
+
+        <div class="anat-grid">
+          <div class="anat-item"><h4>1. Barra superior contínua</h4><p>Representa governança única, direção de diretoria e alinhamento completo entre marketing e comercial.</p></div><div class="anat-item"><h4>2. Duas colunas + ponte central</h4><p>Os dois pilares formam o duplo T: velocidade de produção com IA à esquerda e critério humano sênior à direita, unidos pela ponte em esmeralda.</p></div><div class="anat-item"><h4>3. Destaque no duplo TT</h4><p>Reforça visualmente a grafia proprietária Tactta (com dois Ts), acelerando memorização e diferenciação institucional.</p></div><div class="anat-item"><h4>4. Bloco-âncora inferior</h4><p>Ponto de entrada tático em esmeralda que equilibra o peso geométrico e diferencia o monograma de formas genéricas.</p></div>
+        </div>
+
+        <div class="rules-split">
+          <dl class="spec-list">
+            <div class="spec-row"><dt>Proporção da marca</dt><dd>Monograma arquitetônico 4x × 4x com colunas simétricas; espaçamento de 1,4x até o wordmark TACTTA em caixa alta.</dd></div><div class="spec-row"><dt>Área de proteção (respiro)</dt><dd>Margem de respiro mínima de 1x em todos os lados, garantindo presença sóbria em documentos e apresentações.</dd></div><div class="spec-row"><dt>Redução mínima</dt><dd>Horizontal: mínimo 130 px (digital) ou 30 mm (impresso). Monograma TT: mínimo 20 px ou 7 mm.</dd></div><div class="spec-row"><dt>Quando usar cada versão</dt><dd>Esmeralda #145943 em fundos claros (papel/areia) e Esmeralda Clara #2AA87B sobre Ônix #121210 para contraste impecável.</dd></div>
+          </dl>
+          <div class="min-and-dont">
+            <div class="min-box">
+              <h4>Redução mínima aprovada</h4>
+              <div class="min-row">
+                <div>
+                  <div style="width:128px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#121210"/><rect x="24" y="23" width="10" height="45" fill="#121210"/><rect x="46" y="23" width="10" height="45" fill="#121210"/><rect x="34" y="34" width="12" height="8" fill="#145943"/><rect x="10" y="60" width="10" height="8" fill="#145943"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#121210">TAC<tspan fill="#145943">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#6C6960">REVENUE &amp; AI OPS</text></svg></div>
+                  <span>Horizontal · mín. 120 px / 28 mm</span>
+                </div>
+                <div>
+                  <div style="width:28px;height:28px;background:#121210;border-radius:6px;padding:4px;display:grid;place-items:center;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></svg></div>
+                  <span>Símbolo · mín. 24 px / 8 mm</span>
+                </div>
+              </div>
+            </div>
+            <div class="dont-box">
+              <h4>Usos incorretos (nunca fazer)</h4>
+              <ul>
+                <li>Não esticar, achatar ou alterar o espaçamento entre símbolo e texto.</li>
+                <li>Não aplicar sobre fundo azul, degradês neon ou fotos sem contraste.</li>
+                <li>Não adicionar sombra projetada, contorno externo ou brilho 3D.</li>
+                <li>Não trocar a cor de assinatura fora da paleta oficial da marca.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCO C: 6 CASOS DE USO E APLICAÇÕES REAIS -->
+      <div class="sub-block">
+        <div class="sub-head">
+          <span class="sub-num" style="color:#145943;">03</span>
+          <div>
+            <h3>Casos de uso e aplicações reais</h3>
+            <p>Seis pontos de contato reais da operação comercial e de marketing para avaliar presença da marca no dia a dia.</p>
+          </div>
+        </div>
+
+        <div class="apps-grid">
+
+          <!-- APP 1: CAPA DE PROPOSTA / SLIDE 16:9 -->
+          <div class="app-card">
+            <div class="app-cap">Caso 1 · Capa de Proposta e Deck Executivo</div>
+            <div class="app-stage">
+              <div class="m-slide" style="background:#121210;color:#F5F3EE;">
+                <div class="m-slide-top">
+                  <div style="width:28px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></svg></div>
+                  <span style="color:#2AA87B;">PROPOSTA EXECUTIVA · REVOPS</span>
+                </div>
+                <div>
+                  <h4 style="font-family:'Manrope', sans-serif;">Operação Tática de Marketing e Receita Previsível</h4>
+                  <p>A IA acelera a execução. O critério humano valida cada decisão. O caixa responde.</p>
+                </div>
+                <div class="m-slide-ft">
+                  <span>TACTTA COMPANY</span>
+                  <span>tactta.com.br</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 2: PERFIL INSTAGRAM / SOCIAL -->
+          <div class="app-card">
+            <div class="app-cap">Caso 2 · Perfil do Instagram (Avatar 1:1 + Bio)</div>
+            <div class="app-stage">
+              <div class="m-ig">
+                <div class="ig-top">
+                  <div class="ig-av" style="background:#121210;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></svg></div>
+                  <div class="ig-meta">
+                    <b>@tacttacompany</b>
+                    <span style="color:#145943;font-weight:700;">Tactta Company</span>
+                    <small>Marketing · IA · Receita</small>
+                  </div>
+                </div>
+                <p class="ig-bio">Firma tática de marketing e receita. A IA produz na velocidade da tecnologia; o critério humano decide com foco em MQL, SQL e faturamento.</p>
+                <div class="ig-link" style="color:#145943;">tactta.com.br</div>
+                <div class="ig-hls"><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#145943;background:#F5F3EE;color:#121210;">MÉ</div><span>Método</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#145943;background:#F5F3EE;color:#121210;">RA</div><span>Raio-X</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#145943;background:#F5F3EE;color:#121210;">IA</div><span>IA Ops</span></div><div class="ig-hl"><div class="ig-hl-ring" style="border-color:#145943;background:#F5F3EE;color:#121210;">BO</div><span>Board</span></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 3: CARTÃO EXECUTIVO + ASSINATURA DE E-MAIL -->
+          <div class="app-card">
+            <div class="app-cap">Caso 3 · Cartão Executivo (Frente e Verso)</div>
+            <div class="app-stage">
+              <div class="m-cards">
+                <div class="bcard" style="background:#121210;color:#F5F3EE;">
+                  <div style="width:142px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#F5F3EE">TAC<tspan fill="#2AA87B">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#9E9B92">REVENUE &amp; AI OPS</text></svg></div>
+                  <div class="bcard-bar" style="background:#2AA87B;"></div>
+                </div>
+                <div class="bcard bcard-back" style="background:#F5F3EE;color:#121210;border:1px solid #DDD9CE;">
+                  <div>
+                    <b style="font-family:'Manrope', sans-serif;">Eder Vasconcelos</b>
+                    <span>Sócio · Head de Operações</span>
+                  </div>
+                  <div class="bcard-info">
+                    <span>contato@tactta.com.br</span>
+                    <span style="color:#145943;font-weight:700;">tactta.com.br</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 4: ANÚNCIO DE TRÁFEGO PAGO (META / LINKEDIN ADS) -->
+          <div class="app-card">
+            <div class="app-cap">Caso 4 · Criativo de Tráfego Pago (Topo de Funil)</div>
+            <div class="app-stage">
+              <div class="m-ad" style="background:#121210;color:#F5F3EE;">
+                <div class="m-ad-top">
+                  <span class="m-ad-pill" style="background:#2AA87B;color:#121210;">DIAGNÓSTICO DE RECEITA</span>
+                  <div style="width:24px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></svg></div>
+                </div>
+                <h4 style="font-family:'Manrope', sans-serif;">Consultorias entregam só slides. Agências comuns só apertam botões.</h4>
+                <p>A Tactta une velocidade de IA na produção com governança executiva em cima de MQL, SQL e receita.</p>
+                <div class="m-ad-cta" style="border-color:#2AA87B;color:#2AA87B;">Agendar Raio-X da operação →</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 5: PAINEL / RELATÓRIO RAIO-X DO MÊS -->
+          <div class="app-card">
+            <div class="app-cap">Caso 5 · Interface de Relatório Raio-X do Cliente</div>
+            <div class="app-stage">
+              <div class="m-dash" style="background:#F5F3EE;border:1px solid #DFDCD3;">
+                <div class="md-bar" style="background:#121210;color:#F5F3EE;">
+                  <div style="width:94px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#F5F3EE">TAC<tspan fill="#2AA87B">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#9E9B92">REVENUE &amp; AI OPS</text></svg></div>
+                  <span style="color:#2AA87B;">RAIO-X · ESTRUTURA</span>
+                </div>
+                <div class="md-kpis">
+                  <div class="md-k"><small>ETAPA 1</small><b style="font-family:'Manrope', sans-serif;">MQL</b><span>Lead qualificado</span></div>
+                  <div class="md-k"><small>ETAPA 2</small><b style="font-family:'Manrope', sans-serif;">SQL</b><span>Oportunidade real</span></div>
+                  <div class="md-k" style="border-color:#145943;"><small style="color:#145943;">META FINAL</small><b style="font-family:'Manrope', sans-serif;color:#145943;">CAIXA</b><span>Receita auditada</span></div>
+                </div>
+                <div class="md-sprints">
+                  <span style="background:#121210;color:#F5F3EE;">Sprint 1 · Setup</span>
+                  <span style="background:#121210;color:#F5F3EE;">Sprint 2 · Testes</span>
+                  <span style="background:#121210;color:#F5F3EE;">Sprint 3 · Escala</span>
+                  <span style="background:#145943;color:#FFFFFF;">Sprint 4 · Raio-X</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP 6: KIT FÍSICO (VESTUÁRIO + CADERNO EXECUTIVO) -->
+          <div class="app-card">
+            <div class="app-cap">Caso 6 · Presença Física (Camiseta + Caderno de Reunião)</div>
+            <div class="app-stage">
+              <div class="m-phys">
+                <div class="phys-tee" style="background:#121210;color:#F5F3EE;">
+                  <div class="tee-neck"></div>
+                  <div class="tee-chest"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></svg></div>
+                  <span class="phys-lbl">Camiseta preta · peito esquerdo</span>
+                </div>
+                <div class="phys-book" style="background:#1D1D19;color:#F5F3EE;border-left:6px solid #2AA87B;">
+                  <div class="book-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 184" fill="none"><g transform="translate(80,10)"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></g><text x="120" y="142" text-anchor="middle" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="2.4" fill="#F5F3EE">TAC<tspan fill="#2AA87B">TT</tspan>A</text><text x="120" y="166" text-anchor="middle" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="#9E9B92">REVENUE &amp; AI OPS</text></svg></div>
+                  <span class="phys-lbl">Caderno capa dura · reuniões</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  Dossiê de Identidade Visual (Etapa 4 completa) · Próximo passo após validação: consolidar a apresentação final para votação do Board de Sócios (Etapa 5).
+</footer>
+
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const chs = document.querySelectorAll('[data-chapter]');
+  tabs.forEach(t => {
+    t.addEventListener('click', () => {
+      tabs.forEach(x => x.classList.remove('active'));
+      t.classList.add('active');
+      const v = t.dataset.view;
+      chs.forEach(c => c.classList.toggle('hidden', v !== 'all' && c.dataset.chapter !== v));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Central da Marca · Estudo Pré-Board (RX30 · RX45 · Tactta)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F5F4EF;
+    --surface: #FFFFFF;
+    --ink: #121210;
+    --muted: #62605A;
+    --line: #E2DFD6;
+    --dark: #101012;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Manrope', 'Segoe UI', Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  header.hero {
+    background: var(--dark);
+    color: #F6F5F1;
+    padding: 56px 0 48px;
+    border-bottom: 1px solid #242428;
+  }
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #A5A29B;
+    margin: 0 0 12px;
+  }
+  header.hero h1 {
+    font-size: clamp(30px, 4.4vw, 50px);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    margin: 0 0 14px;
+    max-width: 22ch;
+  }
+  header.hero p.lead {
+    color: #C7C4BC;
+    font-size: 16.5px;
+    max-width: 68ch;
+    margin: 0 0 28px;
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: opacity .15s ease, transform .15s ease;
+  }
+  .btn:hover { opacity: 0.92; transform: translateY(-1px); }
+  .btn-primary { background: #F6F5F1; color: #101012; }
+  .btn-ghost { background: #1A1A1F; color: #F6F5F1; border: 1px solid #2F2F37; }
+
+  main { padding: 48px 0 64px; display: flex; flex-direction: column; gap: 52px; }
+  .sec-title { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.02em; }
+  .sec-sub { margin: 0 0 22px; color: var(--muted); font-size: 14.5px; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-stage {
+    padding: 28px 22px;
+    display: grid;
+    place-items: center;
+    min-height: 126px;
+  }
+  .brand-stage svg { width: min(100%, 248px); height: auto; }
+  .card-body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .kicker { font-size: 10.5px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
+  .card-body h3 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+  .card-body p { margin: 0; font-size: 13.5px; color: #3D3B36; }
+  .dom-badge {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .dom-badge a { color: inherit; text-decoration: none; }
+
+  .link-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px;
+    text-decoration: none;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .link-card:hover { border-color: var(--ink); transform: translateY(-2px); }
+  .link-card .lc-top { display: flex; justify-content: space-between; align-items: center; }
+  .link-card .badge {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #EFECE3;
+    color: #2B2A26;
+  }
+  .link-card h3 { margin: 4px 0 0; font-size: 18px; }
+  .link-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+
+  .docs-list {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .doc-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    color: var(--ink);
+    transition: background .12s ease;
+  }
+  .doc-row:last-child { border-bottom: none; }
+  .doc-row:hover { background: #FAF9F5; }
+  .doc-row b { display: block; font-size: 14.5px; }
+  .doc-row span { display: block; font-size: 12.5px; color: var(--muted); }
+  .doc-row .go { font-size: 12.5px; font-weight: 700; white-space: nowrap; }
+
+  .svg-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .svg-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+  }
+  .svg-box h4 { margin: 0 0 10px; font-size: 15px; }
+  .svg-links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .svg-links a {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--ink);
+    background: #F5F4EF;
+    border: 1px solid var(--line);
+    padding: 5px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+  .svg-links a:hover { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
+
+  .reserve {
+    background: #FAF6EA;
+    border: 1px solid #E8DCBA;
+    border-radius: 14px;
+    padding: 18px 22px;
+    font-size: 13.5px;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 48px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  @media (max-width: 900px) {
+    .grid-3, .grid-2, .svg-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Central de Branding da Agência · Atualizado em 11/12/2026</p>
+    <h1>Estudo de Marca: RX30, RX45 e Tactta</h1>
+    <p class="lead">Portal único reunindo os estudos interativos de identidade visual, diagramação das logos, 6 aplicações reais por marca, kit de 24 arquivos SVG, board no Miro e documentos no Google Drive para preparação da decisão do board de sócios.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="./dossie-logos.html">Abrir Dossiê Completo (Logos + Diagramação + Aplicações) →</a>
+      <a class="btn btn-ghost" href="./direcao-visual.html">Galeria Comparativa Lado a Lado</a>
+      <a class="btn btn-ghost" href="https://miro.com/app/board/uXjVEDs8uEs=/" target="_blank" rel="noopener">Abrir Board no Miro ↗</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2 class="sec-title">1. Os 3 finalistas em estudo</h2>
+    <p class="sec-sub">Todos com domínio .com.br direto livre (verificado em 11/12/2026) e sem agência concorrente exata no Brasil.</p>
+    <div class="grid-3">
+      <article class="card">
+        <div class="brand-stage" style="background:#0E0E10;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M40 8 A32 32 0 0 1 70.5 30" stroke="#F6F5F2" stroke-width="6.5"/><path d="M70.5 50 A32 32 0 0 1 40 72" stroke="#F6F5F2" stroke-width="6.5"/><path d="M30 70.5 A32 32 0 0 1 9.5 40" stroke="#F6F5F2" stroke-width="6.5"/><path d="M12.5 24 A32 32 0 0 1 31 9.3" stroke="#E54826" stroke-width="6.5"/><path d="M27 27 L53 53" stroke="#F6F5F2" stroke-width="6.5" stroke-linecap="square"/><path d="M53 27 L27 53" stroke="#E54826" stroke-width="6.5" stroke-linecap="square"/><circle cx="40" cy="40" r="4.5" fill="#F6F5F2"/></g><text x="102" y="54" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#F6F5F2">RX<tspan fill="#E54826">30</tspan></text><text x="104" y="74" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9A9AA3">COMPANY</text></svg></div>
+        <div class="card-body">
+          <span class="kicker" style="color:#E54826;">Ritmo e Prestação de Contas</span>
+          <h3>RX30 Company</h3>
+          <p>Raio-X real. Receita em ciclos de 30 dias. Anel de 4 sprints + X diagnóstico sobre Carbono e Vermelho-Sinal.</p>
+          <div class="dom-badge">
+            <span>rx30.com.br · LIVRE</span>
+            <a href="./dossie-logos.html#sec-rx30" style="color:#E54826;">Ver dossiê →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="brand-stage" style="background:#101112;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 88" fill="none"><g transform="translate(4,4)"><path d="M12 68 V12 H68" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square"/><path d="M68 38 V68 H38" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="square" opacity="0.32"/><path d="M22 58 L62 18" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/><path d="M38 18 H62 V42" stroke="#D49B2A" stroke-width="7.5" stroke-linecap="square"/></g><text x="102" y="54" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#F7F6F2">RX<tspan fill="#D49B2A">45</tspan><tspan font-size="24" dy="-16" fill="#D49B2A">°</tspan></text><text x="104" y="74" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9B9E9F">GROWTH &amp; AI</text></svg></div>
+        <div class="card-body">
+          <span class="kicker" style="color:#B8811B;">Precisão e Trajetória 45°</span>
+          <h3>RX45 Growth &amp; AI</h3>
+          <p>Precisão no diagnóstico. Receita em 45 graus. Moldura diagnóstica + seta exata de 45° sobre Obsidiana e Ouro-Âmbar.</p>
+          <div class="dom-badge">
+            <span>rx45.com.br · LIVRE</span>
+            <a href="./dossie-logos.html#sec-rx45" style="color:#B8811B;">Ver dossiê →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="brand-stage" style="background:#121210;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none"><g transform="translate(4,4)"><rect x="10" y="14" width="60" height="9" fill="#F5F3EE"/><rect x="24" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="46" y="23" width="10" height="45" fill="#F5F3EE"/><rect x="34" y="34" width="12" height="8" fill="#2AA87B"/><rect x="10" y="60" width="10" height="8" fill="#2AA87B"/></g><text x="102" y="53" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2.4" fill="#F5F3EE">TAC<tspan fill="#2AA87B">TT</tspan>A</text><text x="104" y="74" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#9E9B92">REVENUE &amp; AI OPS</text></svg></div>
+        <div class="card-body">
+          <span class="kicker" style="color:#145943;">Firma Executiva de Receita</span>
+          <h3>Tactta Company</h3>
+          <p>Velocidade de IA. Rigor de diretoria. Monograma arquitetônico duplo T sobre Ônix, Areia e Verde-Esmeralda.</p>
+          <div class="dom-badge">
+            <span>tactta.com.br · LIVRE</span>
+            <a href="./dossie-logos.html#sec-tactta" style="color:#145943;">Ver dossiê →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title">2. Materiais interativos publicados</h2>
+    <p class="sec-sub">Páginas responsivas (desktop e celular) prontas para abrir em reunião.</p>
+    <div class="grid-2">
+      <a class="link-card" href="./dossie-logos.html">
+        <div class="lc-top"><span class="badge">Principal · Etapa 4B</span><span>Abrir →</span></div>
+        <h3>Dossiê Completo: Logos, Significado, Diagramação e 6 Aplicações</h3>
+        <p>Abas por marca com as 6 versões da logo, malha construtiva 18x × 4x, área de proteção 1x, redução mínima, usos incorretos e 6 aplicações reais (Proposta, Instagram, Cartão, Ads, Raio-X UI e Kit Físico).</p>
+      </a>
+      <a class="link-card" href="./direcao-visual.html">
+        <div class="lc-top"><span class="badge">Comparativo · Etapa 4A</span><span>Abrir →</span></div>
+        <h3>Galeria Comparativa de Direção Visual e Paletas</h3>
+        <p>Visão lado a lado das 3 marcas com filtro individual, clique para copiar códigos HEX, fontes Google Fonts, capas de proposta e tabela de critérios visuais.</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title">3. Miro e Google Drive (documentação sincronizada)</h2>
+    <p class="sec-sub">Todos os documentos de estratégia, PUV, naming e identidade organizados na mesma sequência.</p>
+    <div class="docs-list">
+      <a class="doc-row" href="https://miro.com/app/board/uXjVEDs8uEs=/" target="_blank" rel="noopener">
+        <div><b>Board Exclusivo no Miro · Marca da Agência (10 Frames)</b><span>Premissas, 3 Finalistas, Triagem, PUV Central, Pitch, Direção Visual e Dossiês RX30, RX45 e Tactta</span></div>
+        <span class="go">Abrir Miro ↗</span>
+      </a>
+      <a class="doc-row" href="https://drive.google.com/drive/folders/1priUR8cvRN3VXjybk7L_FYThShu2hE9K" target="_blank" rel="noopener">
+        <div><b>Pasta Oficial no Google Drive · Branding e Marca</b><span>Repositório central da agência com todos os Google Docs e arquivos SVG</span></div>
+        <span class="go">Abrir Drive ↗</span>
+      </a>
+      <a class="doc-row" href="https://docs.google.com/document/d/11_Jb_gZO9X32sv-L3kPR4GQeAiVPN0S5XO6uuD5cEsw/edit" target="_blank" rel="noopener">
+        <div><b>Doc 01 · Naming e Significados da Marca (RX30, RX45 e Tactta)</b><span>Contexto, origem, tese, comparativo, triagem de domínios e nota de reserva C30</span></div>
+        <span class="go">Abrir Doc ↗</span>
+      </a>
+      <a class="doc-row" href="https://docs.google.com/document/d/1KRONH7Per5LPbCgc19pzNPLVp0NjJ7a4p4IID9ksKNI/edit" target="_blank" rel="noopener">
+        <div><b>Doc 02 · PUV, Posicionamento e Narrativa Comercial</b><span>JTBD tático, falha estrutural, regra anti-cópia, PUVs (Ganho/Medo/Lógica), taglines e pitch de 20s</span></div>
+        <span class="go">Abrir Doc ↗</span>
+      </a>
+      <a class="doc-row" href="https://docs.google.com/document/d/14Pdwd6DkXsLfm-WWrcZeM-BxpImZ2yXa8NMlQQjq2EM/edit" target="_blank" rel="noopener">
+        <div><b>Doc 03 · Direção Visual e Estudos de Logo</b><span>Sistemas visuais, paletas de 5 cores sem azul de fundo e tipografias Google Fonts</span></div>
+        <span class="go">Abrir Doc ↗</span>
+      </a>
+      <a class="doc-row" href="https://docs.google.com/document/d/1PcRXqJ8Gx1t-uzkjHrz3SEOhE4WSXqpiqTX8-dlyvBU/edit" target="_blank" rel="noopener">
+        <div><b>Doc 04 · Logos, Significado, Diagramação e Aplicações</b><span>Anatomia de cada traço, malha construtiva, regras de não-uso e os 6 casos de uso reais</span></div>
+        <span class="go">Abrir Doc ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title">4. Kit vetorial oficial (24 arquivos SVG)</h2>
+    <p class="sec-sub">Clique em qualquer arquivo para abrir em tela cheia ou salvar o vetor.</p>
+    <div class="svg-grid">
+      <div class="svg-box">
+        <h4>RX30 (8 SVGs)</h4>
+        <div class="svg-links">
+          <a href="./logos/rx30_h_dark.svg" target="_blank">Horizontal Escura</a>
+          <a href="./logos/rx30_h_light.svg" target="_blank">Horizontal Clara</a>
+          <a href="./logos/rx30_v_dark.svg" target="_blank">Vertical Escura</a>
+          <a href="./logos/rx30_v_light.svg" target="_blank">Vertical Clara</a>
+          <a href="./logos/rx30_m_dark.svg" target="_blank">Símbolo Escuro</a>
+          <a href="./logos/rx30_m_light.svg" target="_blank">Símbolo Claro</a>
+          <a href="./logos/rx30_h_mono_dark.svg" target="_blank">Mono Preto</a>
+          <a href="./logos/rx30_h_mono_light.svg" target="_blank">Mono Branco</a>
+        </div>
+      </div>
+      <div class="svg-box">
+        <h4>RX45 (8 SVGs)</h4>
+        <div class="svg-links">
+          <a href="./logos/rx45_h_dark.svg" target="_blank">Horizontal Escura</a>
+          <a href="./logos/rx45_h_light.svg" target="_blank">Horizontal Clara</a>
+          <a href="./logos/rx45_v_dark.svg" target="_blank">Vertical Escura</a>
+          <a href="./logos/rx45_v_light.svg" target="_blank">Vertical Clara</a>
+          <a href="./logos/rx45_m_dark.svg" target="_blank">Símbolo Escuro</a>
+          <a href="./logos/rx45_m_light.svg" target="_blank">Símbolo Claro</a>
+          <a href="./logos/rx45_h_mono_dark.svg" target="_blank">Mono Preto</a>
+          <a href="./logos/rx45_h_mono_light.svg" target="_blank">Mono Branco</a>
+        </div>
+      </div>
+      <div class="svg-box">
+        <h4>Tactta (8 SVGs)</h4>
+        <div class="svg-links">
+          <a href="./logos/tactta_h_dark.svg" target="_blank">Horizontal Escura</a>
+          <a href="./logos/tactta_h_light.svg" target="_blank">Horizontal Clara</a>
+          <a href="./logos/tactta_v_dark.svg" target="_blank">Vertical Escura</a>
+          <a href="./logos/tactta_v_light.svg" target="_blank">Vertical Clara</a>
+          <a href="./logos/tactta_m_dark.svg" target="_blank">Símbolo Escuro</a>
+          <a href="./logos/tactta_m_light.svg" target="_blank">Símbolo Claro</a>
+          <a href="./logos/tactta_h_mono_dark.svg" target="_blank">Mono Preto</a>
+          <a href="./logos/tactta_h_mono_light.svg" target="_blank">Mono Branco</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="reserve">
+    <strong>Nome em reserva (Plano B): C30</strong> — Ciclo de 30 dias. Domínios livres: <code>c30company.com.br/.com</code>, <code>c30growth.com.br/.com</code> e <code>c30ai.com.br</code>. Pendências finais antes do registro da vencedora: busca oficial no INPI (Classe 35) e confirmação direta dos <code>@</code> no app do Instagram.
+  </div>
+
+</main>
+
+<footer class="wrap">
+  Central da Marca da Agência · Próxima etapa: Deck Executivo Final para votação do Board de Sócios.
+</footer>
+
+</body>
+</html>
