@@ -104,7 +104,11 @@
     cursor: pointer;
     transition: background .16s ease, color .16s ease, border-color .16s ease;
   }
-  .tab-btn.active, .tab-btn:hover {
+  .tab-btn:hover:not(.active) {
+    background: #ECE9DF;
+    border-color: #B8B4A8;
+  }
+  .tab-btn.active {
     background: var(--ink);
     color: #FFFFFF;
     border-color: var(--ink);
@@ -490,9 +494,56 @@
     font-weight: 700;
     color: var(--ink);
   }
+  main.wrap {
+    display: flex;
+    flex-direction: column;
+  }
+  body.single-brand .sec-core {
+    order: 99;
+    border-top: 1px solid var(--line);
+    border-bottom: none;
+  }
+  body.single-brand .grid-3 {
+    grid-template-columns: 1fr;
+  }
+  body.single-brand .sec-core .grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  body.single-brand .brand-card .stage-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body.single-brand .brand-card .stage-light {
+    border-bottom: none;
+    border-left: 1px solid var(--line);
+  }
+  body.single-brand .concept-card {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 28px;
+    align-items: start;
+  }
+  body.single-brand .concept-card > div:first-child,
+  body.single-brand .concept-card .pitch-quote,
+  body.single-brand .concept-card .emo-line {
+    grid-column: 1 / -1;
+  }
+  body.single-brand .concept-card .meta-box {
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+  }
+  body.single-brand .mockup-slide {
+    max-width: 720px;
+  }
+  body.single-brand table {
+    min-width: 0;
+  }
   .hidden { display: none !important; }
   @media (max-width: 980px) {
-    .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    .grid-3, .grid-2,
+    body.single-brand .sec-core .grid-3,
+    body.single-brand .brand-card .stage-pair,
+    body.single-brand .concept-card { grid-template-columns: 1fr; }
+    body.single-brand .brand-card .stage-light { border-left: none; border-top: 1px solid var(--line); }
   }
 </style>
 </head>
@@ -527,7 +578,7 @@
 
 <main class="wrap">
 
-  <section>
+  <section class="sec-core">
     <div class="sec-head">
       <div>
         <p class="eyebrow" style="color:var(--muted);margin-bottom:4px;">01 · Por que a Marca Nasce</p>
@@ -1003,53 +1054,53 @@
         <thead>
           <tr>
             <th>Critério de decisão</th>
-            <th>RX30</th>
-            <th>RX45</th>
-            <th>Tactta</th>
+            <th data-brand="rx30">RX30</th>
+            <th data-brand="rx45">RX45</th>
+            <th data-brand="tactta">Tactta</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td><strong>Eixo conceitual</strong></td>
-            <td>Ciclo de 30 dias e transparência mensal</td>
-            <td>Ângulo de 45° e trajetória sustentável</td>
-            <td>Firma tática de execução (AI Ops GTM)</td>
+            <td data-brand="rx30">Ciclo de 30 dias e transparência mensal</td>
+            <td data-brand="rx45">Ângulo de 45° e trajetória sustentável</td>
+            <td data-brand="tactta">Firma tática de execução (AI Ops GTM)</td>
           </tr>
           <tr>
             <td><strong>Tagline principal</strong></td>
-            <td>Raio-X real. Receita em ciclos de 30 dias.</td>
-            <td>Precisão no diagnóstico. Receita em 45 graus.</td>
-            <td>Velocidade de IA. Rigor de diretoria.</td>
+            <td data-brand="rx30">Raio-X real. Receita em ciclos de 30 dias.</td>
+            <td data-brand="rx45">Precisão no diagnóstico. Receita em 45 graus.</td>
+            <td data-brand="tactta">Velocidade de IA. Rigor de diretoria.</td>
           </tr>
           <tr>
             <td><strong>Sensação imediata</strong></td>
-            <td>Velocidade, telemetria, pulso mensal</td>
-            <td>Engenharia, precisão, crescimento estável</td>
-            <td>Firma de diretoria, solidez, governança</td>
+            <td data-brand="rx30">Velocidade, telemetria, pulso mensal</td>
+            <td data-brand="rx45">Engenharia, precisão, crescimento estável</td>
+            <td data-brand="tactta">Firma de diretoria, solidez, governança</td>
           </tr>
           <tr>
             <td><strong>Cor de assinatura</strong></td>
-            <td>Vermelho-Sinal (#E54826) sobre Carbono</td>
-            <td>Ouro-Âmbar (#D49B2A) sobre Obsidiana</td>
-            <td>Verde-Esmeralda (#145943) sobre Ônix e Areia</td>
+            <td data-brand="rx30">Vermelho-Sinal (#E54826) sobre Carbono</td>
+            <td data-brand="rx45">Ouro-Âmbar (#D49B2A) sobre Obsidiana</td>
+            <td data-brand="tactta">Verde-Esmeralda (#145943) sobre Ônix e Areia</td>
           </tr>
           <tr>
             <td><strong>Força do símbolo isolado</strong></td>
-            <td>Alta (ciclo de 4 sprints + X)</td>
-            <td>Muito alta (seta geométrica de 45°)</td>
-            <td>Muito alta (monograma arquitetônico TT)</td>
+            <td data-brand="rx30">Alta (ciclo de 4 sprints + X)</td>
+            <td data-brand="rx45">Muito alta (seta geométrica de 45°)</td>
+            <td data-brand="tactta">Muito alta (monograma arquitetônico TT)</td>
           </tr>
           <tr>
             <td><strong>Domínio .com.br direto</strong></td>
-            <td>rx30.com.br (Livre)</td>
-            <td>rx45.com.br (Livre)</td>
-            <td>tactta.com.br (Livre)</td>
+            <td data-brand="rx30">rx30.com.br (Livre)</td>
+            <td data-brand="rx45">rx45.com.br (Livre)</td>
+            <td data-brand="tactta">tactta.com.br (Livre)</td>
           </tr>
           <tr>
             <td><strong>Longevidade (5+ anos)</strong></td>
-            <td>Boa (sempre remete ao ciclo de 30 dias)</td>
-            <td>Muito alta (geometria de crescimento)</td>
-            <td>Máxima (atemporal para grupo ou holding)</td>
+            <td data-brand="rx30">Boa (sempre remete ao ciclo de 30 dias)</td>
+            <td data-brand="rx45">Muito alta (geometria de crescimento)</td>
+            <td data-brand="tactta">Máxima (atemporal para grupo ou holding)</td>
           </tr>
         </tbody>
       </table>
@@ -1067,15 +1118,20 @@
 <script>
   const btns = document.querySelectorAll('.tab-btn');
   const items = document.querySelectorAll('[data-brand]');
-  btns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      btns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const f = btn.dataset.filter;
-      items.forEach(el => {
-        el.classList.toggle('hidden', f !== 'all' && el.dataset.brand !== f);
-      });
+  const navBar = document.querySelector('nav.tabs');
+  function applyFilter(f, shouldScroll) {
+    btns.forEach(b => b.classList.toggle('active', b.dataset.filter === f));
+    document.body.classList.toggle('single-brand', f !== 'all');
+    items.forEach(el => {
+      el.classList.toggle('hidden', f !== 'all' && el.dataset.brand !== f);
     });
+    if (shouldScroll && navBar) {
+      const top = navBar.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  }
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => applyFilter(btn.dataset.filter, true));
   });
 
   const toast = document.getElementById('toast');
